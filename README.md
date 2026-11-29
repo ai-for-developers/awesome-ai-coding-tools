@@ -1104,6 +1104,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[SaaSCity MCP](https://saascity.io/mcp)** – Keyless remote Streamable HTTP MCP server (`https://saascity.io/api/mcp`) for Claude Code, Cursor, Codex and any MCP client: checks site launch readiness, matches startup launch directories with DR and link metadata, runs SaaS metric calculators, verifies backlinks, and submits products to SaaSCity with no API key required.
 - **[HOL Plugins](https://hol.org/plugins)** – Directory of AI coding plugins, skills, and MCP servers for Claude Code, Codex, Cursor, and other runtimes, ranked by trust score.
 - **[Klar](https://github.com/klar-run/klar)** – Local stdio MCP server (`klar-mcp`) and Claude Code plugin that add React chart components in plain SVG to a project: 110 charts and 12 example dashboards, light and dark, MIT.
+- **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 
 ---
 
