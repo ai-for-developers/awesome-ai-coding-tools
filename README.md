@@ -881,6 +881,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[FreeAITokens](https://freeaitokens.co)** – Local endpoint and desktop app that routes each request across the free tiers of AI providers and fails over when one hits its limit.
 - **[Casama](https://casama.ai)** – AI teammates that run code on their own sandboxed Linux computers and can hand coding tasks to Claude Code, Codex or Cursor, with approval before risky actions, a CLI, a TypeScript client and a docs MCP server.
 - **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
+- **[Ravelon](https://ravelon.app)** – Desktop workspace for SSH, SFTP, RDP and VNC sessions that also runs coding agents like Claude Code, Codex, Gemini CLI and OpenCode in tabs and splits, with git worktrees and change review. Free app for Windows, macOS and Linux.
 
 ---
 
