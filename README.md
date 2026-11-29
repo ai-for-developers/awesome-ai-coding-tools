@@ -877,6 +877,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[agy-usage](https://github.com/qiudai0627/agy-usage)** – Zero-dependency local quota and token usage monitor for Google Antigravity with a macOS notch-safe floating pill, Windows taskbar widget, CLI statusline, and 11-language web dashboard tracking Gemini and Claude/GPT 5h/7d reset timers. Free and open source (MIT).
 - **[FreeAITokens](https://freeaitokens.co)** – Local endpoint and desktop app that routes each request across the free tiers of AI providers and fails over when one hits its limit.
 - **[Casama](https://casama.ai)** – AI teammates that run code on their own sandboxed Linux computers and can hand coding tasks to Claude Code, Codex or Cursor, with approval before risky actions, a CLI, a TypeScript client and a docs MCP server.
+- **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
 
 ---
 
