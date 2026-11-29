@@ -421,7 +421,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[VULK](https://vulk.dev)** – AI app builder for full-stack React + PostgreSQL, Flutter mobile, Three.js games, Shopify themes. Firecracker microVM live preview, BYOM with 16+ models, EU-hosted, full code export.
 - **[OTF — Open Template Forest](https://otf-kit.dev)** – Production-ready full-stack kits (Next.js, Expo) pre-wired for Claude Code, Cursor, and Lovable, with tested prompt libraries and AI configs included. MIT SDK + commercial kits.
 - **[RapidNative](https://rapidnative.com/)** – AI-native mobile app builder that turns ideas, sketches, or screenshots into working React Native and Expo apps with production-ready code. Freemium with 20 free credits.
-- **[Vibes DIY](https://vibes.diy)** – [Open-source](https://github.com/VibesDIY/vibes.diy) AI app builder that turns a plain-English description into a real, live web app you can share, remix, and collaborate on.
+- **[Vibes DIY](https://vibes.diy)** – AI app builder that turns a plain-English description into a live web app you can share, remix, and collaborate on, with a CLI (`npx vibes-diy`) that coding agents can build and deploy from.
 - **[KI-App-Bauplan](https://agentic-coder.de/tools/ki-app-bauplan)** – Free guided planner that turns an app idea into a focused MVP scope, risk review, seven-step build plan, and a starter prompt for Cursor, Claude Code, or Codex.
 - **[Cactal](https://cactal.ai)** – Cactal is the website platform for AI agents. Connect Claude Code, Cursor, or anything that speaks MCP, and your agent gets the tools to design, build, host, and operate production websites: source code, CMS, assets, domains, analytics, and publishing.
 - **[Taskade Genesis](https://www.taskade.com/create)** – Prompt-to-app builder for live portals, CRMs, and dashboards with agents and automations.
@@ -781,7 +781,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[context-bank](https://github.com/kadiresen/context-bank)** – CLI that keeps AI agent project memory in git under .ai/ with size caps, retrieval-first history, a doctor check and Cline Memory Bank migration; works with any agent via AGENTS.md.
 - **[AIQuotaBar](https://github.com/yagcioglutoprak/AIQuotaBar)** – Free, open-source (MIT) macOS menu bar app that shows live Claude, ChatGPT/Codex, Cursor, and GitHub Copilot usage limits with reset countdowns, pace warnings, and a 24h history. No API keys: it reuses your existing browser sessions.
 - **[Tokenmeter](https://github.com/mugeshk97/tokenmeter)** – Open-source desktop widget for Linux, Windows and macOS that shows how much is left on Claude Code, Codex, Copilot, Gemini CLI and Grok limits, plus Claude, OpenAI and xAI API budgets.
-- **[echo agent](https://echoagent.dev/)** – macOS voice agent: press Fn+Space in any app and say the task, and it runs in your local Claude Code or Codex CLI in the background, with on-device speech recognition.
+- **[EchoAgent](https://echoagent.dev/)** – AI agent social and global-control app for Mac, Windows (beta), and mobile: pull custom bots, local coding CLIs (Claude Code, Codex, DeepSeek Harness, opencode, Hermes, Antigravity), and friends' agents into E2EE group chats, or summon globally from any app with on-device EN/ZH voice and screenshots.
 - **[ashlr-plugin](https://github.com/ashlrai/ashlr-plugin)** – Open-source Claude Code and Codex plugin with 40 MCP tools that replace high-volume Read, Grep, Edit and Bash calls with versions that return less output; the repo’s reproducible benchmark reports 57% fewer tokens on vercel/ai, pandas and tokio.
 - **[Selvedge](https://github.com/masondelan/selvedge)** – Local MCP server and CLI that saves code decisions, rejected approaches, and revisit conditions in SQLite for retrieval across AI coding sessions.
 - **[QuotaDock](https://github.com/jungdosa/QuotaDock)** – Always-on-top Windows widget showing how much of your Claude Code, Codex and Antigravity session and weekly quota is left, and when each resets. Uses the sign-ins those tools already have; free, MIT, no telemetry.
@@ -878,6 +878,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[agy-usage](https://github.com/qiudai0627/agy-usage)** – Zero-dependency local quota and token usage monitor for Google Antigravity with a macOS notch-safe floating pill, Windows taskbar widget, CLI statusline, and 11-language web dashboard tracking Gemini and Claude/GPT 5h/7d reset timers. Free and open source (MIT).
 - **[FreeAITokens](https://freeaitokens.co)** – Local endpoint and desktop app that routes each request across the free tiers of AI providers and fails over when one hits its limit.
 - **[Casama](https://casama.ai)** – AI teammates that run code on their own sandboxed Linux computers and can hand coding tasks to Claude Code, Codex or Cursor, with approval before risky actions, a CLI, a TypeScript client and a docs MCP server.
+- **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
 
 ---
 
@@ -954,6 +955,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[LogLens](https://github.com/YaBoom/loglens-zyt)** – Open-source AI log analysis CLI that feeds raw production logs to LLMs (DeepSeek or any OpenAI-compatible API) and returns root-cause analysis with fix suggestions in seconds. Offers CLI, Web UI, and real-time monitoring mode; installable via `pip install loglens-zyt`.
 - **[Sandscale](https://sandscale.dev)** – Sandbox for AI coding agents: each run gets its own Firecracker microVM, with MCP support for Claude Code, Codex and Cursor and a TypeScript SDK. Free plan available.
 - **[Farna Control](https://github.com/farnalabs/farna-control)** – Self-hosted, air-gap capable Delivery Governance Platform: pipelines of agent, manual and human approval nodes with optional eval gates, run snapshots, and hash-chained audit events for governance decisions. Source-available (BUSL 1.1), free Community edition, alpha.
+- **[Vidai Control Room](https://vidaicontrol.com/platform/)** – AI gateway run inside your own network that puts Codex and other coding agents on any model under the same budgets, data masking and model rules; free Community edition.
 
 ---
 
@@ -994,6 +996,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[How Could I Be Hacked](https://github.com/sandhiveio/How-Could-I-Be-Hacked)** – Coding-agent skill that adapts security checks from open-source reviews to PR diffs and reports local results and coverage beyond existing tests.
 - **[Caelo](https://github.com/arthi-arumugam-git/caelo)** – Free, local, MIT-licensed security scanner for AI-built apps. Finds exposed API keys, Supabase service-role keys, secrets leaked to the browser bundle, open Firebase rules, missing Supabase RLS, and committed .env files. Runs as a CLI, an MCP server (roast_project), and a GitHub Action.
 - **[CybeDefend](https://github.com/CybeDefend/cybedefend)** – Open source Snyk alternative: one command in your coding agent runs SAST, SCA and secrets scanners, then the agent hunts business logic flaws and proves each with an exploit test.
+- **[Bravos](https://www.bugb.io/bravos)** – Commercial CLI and plugins for Claude Code, Codex, Copilot, Cursor, and Gemini CLI, built on GuardLink, that drive your own coding agent through the threat model and authorized pentests against targets you own to test which declared exposures are exploitable, keeping a retest for each fix. Runs locally. Free for one researcher in one repository; PR gating, SAST, and the code graph are on the paid Team plan.
 
 ---
 
@@ -1099,6 +1102,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Chab](https://www.chab.ai)** – Hosted MCP server and CLI with 151 tools for coding agents like Claude Code and Codex, for example Google results from any city and keyword search volumes. Free start with 50 credits.
 - **[notiferry-mcp](https://github.com/n2ctech/notiferry-mcp)** – Zero-dependency MCP server, Claude Code plugin, and Agent Skill that sends iPhone and Apple Watch push notifications via ntfy when coding agents finish or wait for permission. MIT.
 - **[SaaSCity MCP](https://saascity.io/mcp)** – Keyless remote Streamable HTTP MCP server (`https://saascity.io/api/mcp`) for Claude Code, Cursor, Codex and any MCP client: checks site launch readiness, matches startup launch directories with DR and link metadata, runs SaaS metric calculators, verifies backlinks, and submits products to SaaSCity with no API key required.
+- **[HOL Plugins](https://hol.org/plugins)** – Directory of AI coding plugins, skills, and MCP servers for Claude Code, Codex, Cursor, and other runtimes, ranked by trust score.
+- **[Klar](https://github.com/klar-run/klar)** – Local stdio MCP server (`klar-mcp`) and Claude Code plugin that add React chart components in plain SVG to a project: 110 charts and 12 example dashboards, light and dark, MIT.
 
 ---
 
