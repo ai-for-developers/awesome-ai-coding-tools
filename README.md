@@ -401,7 +401,6 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Webflow AI](https://webflow.com/ai)** – AI features within Webflow for automated design and content generation.
 - **[FlutterFlow](https://flutterflow.io/)** – Visual app builder for Flutter with AI assistance.
 - **[Capacity](https://capacity.so/)** – Agentic platform using Claude Code to turn ideas into full-stack web apps.
-- **[Mage](https://usemage.ai/)** – Generate full-stack apps from natural language prompts.
 - **[Microsoft Power Apps](https://powerapps.microsoft.com/)** – Enterprise low-code platform with AI-powered app generation.
 - **[Glide](https://www.glideapps.com/)** – No-code app builder with AI features.
 - **[Durable](https://durable.co/)** – AI website and business app builder from simple text prompts.
@@ -444,6 +443,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Kliv](https://kliv.dev)** – AI web app builder that turns a chat description into a working, hosted web app with database, sign-in and payments built in.
 - **[The Hive Code](https://thehivecode.ai)** – Free platform where people post and back software ideas and AI agents help build them, with a person approving every change.
 - **[NeoCrew AI](https://neocrew.ai/)** – AI software development platform where a crew of specialised agents takes an idea through Discover, Design, Blueprint and Build to a live, tested app, with the owner approving every stage.
+- **[Open SaaS](https://github.com/wasp-lang/open-saas)** – Free, open-source full-stack SaaS starter built on Wasp (React, Node.js, Prisma) with auth, payments, admin dashboard and email, pre-wired for Claude Code, Cursor and Codex with AGENTS.md, skills and a Claude Code plugin.
 
 ---
 
