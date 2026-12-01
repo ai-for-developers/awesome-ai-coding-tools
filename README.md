@@ -883,6 +883,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
 - **[gas](https://github.com/gilador/gas)** – Menu bar app and floating panel that show Claude Code, Codex and Grok plan usage limits and reset times. Free and open source.
 
+- **[The Enso Method](https://github.com/EnsoDynamics/enso-method)** – Agent skills for Claude Code and Codex that record business assumptions with evidence and confidence, and preserve requirements as the source of truth.
+
 ---
 
 ## AI Frameworks and SDKs
