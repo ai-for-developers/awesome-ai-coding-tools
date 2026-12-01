@@ -1001,6 +1001,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Bravos](https://www.bugb.io/bravos)** – Commercial CLI and plugins for Claude Code, Codex, Copilot, Cursor, and Gemini CLI, built on GuardLink, that drive your own coding agent through the threat model and authorized pentests against targets you own to test which declared exposures are exploitable, keeping a retest for each fix. Runs locally. Free for one researcher in one repository; PR gating, SAST, and the code graph are on the paid Team plan.
 
 ---
+- **[clawleak](https://github.com/tranhoangtu-it/clawleak)** – Zero-dependency, 100% offline secret scanner, lossless JSON/JSONL AST redactor, and Claude Code PreToolUse hook for Claude Code, Cursor, Codex, Gemini CLI, Aider, and MCP configs (160 built-in detectors, MIT).
 
 ## Database and API Tools
 
