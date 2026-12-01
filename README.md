@@ -1111,6 +1111,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
 
 ---
+- **[Thalius Hippocampus](https://www.thalius.ai/developers/mcp)** – Remote MCP server (`https://hippocampus.thalius.ai/mcp`, OAuth sign-in, no API key) with plugins for Claude Code, Codex, Cursor and Gemini CLI. Gives coding agents a team's documents (specifications, standards, design decisions) as memory: search, read and quote passages with their page and link. Free plan, then paid.
 
 ## Related Lists
 
