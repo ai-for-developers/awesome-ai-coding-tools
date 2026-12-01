@@ -881,6 +881,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[FreeAITokens](https://freeaitokens.co)** – Local endpoint and desktop app that routes each request across the free tiers of AI providers and fails over when one hits its limit.
 - **[Casama](https://casama.ai)** – AI teammates that run code on their own sandboxed Linux computers and can hand coding tasks to Claude Code, Codex or Cursor, with approval before risky actions, a CLI, a TypeScript client and a docs MCP server.
 - **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
+- **[Meimaobing](https://meimaobing.ai/)** – Unified AI API gateway with one wallet for 31+ models (GPT, Claude, Gemini, Grok, DeepSeek, Qwen); native Anthropic-compatible endpoint alongside the OpenAI-compatible `/v1`, so Claude Code, Codex and Cursor connect by changing one base URL. Per-tool setup docs with one-click terminal config; free trial credit on signup.
 
 ---
 
