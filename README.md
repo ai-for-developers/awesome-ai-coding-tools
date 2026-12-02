@@ -281,8 +281,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Pilothouse](https://usepilothouse.com)** – Free, open-source (MIT) desktop app that runs Claude Code, Codex, Gemini CLI, Antigravity and opencode side by side in terminal tabs, with one inbox for their approvals, hand-off between agents when one hits its usage limit, and an iPhone app or browser to answer them away from the desk, end-to-end encrypted.
 
 ---
-
-## CLI Tools
+- **[Oricode AI](https://marketplace.visualstudio.com/items?itemName=OricodeAI.oricode-ai)** – SAP-specialized AI coding agent for VS Code and Eclipse ADT. Builds complete ABAP RAP stacks (table + CDS + behavior + service binding + OData V4) from natural-language prompts against real SAP systems, self-corrects DDIC and Open SQL errors, and scaffolds Vue/React/Fiori frontends. Works on ABAP Cloud, S/4HANA on-prem, and NW ABAP.
+CLI Tools
 
 - **[Warp](https://www.warp.dev/)** – AI-enhanced terminal with smart command suggestions and collaborative workflows.
 - **[Claude Code](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview)** – Anthropic's terminal-based coding agent.
