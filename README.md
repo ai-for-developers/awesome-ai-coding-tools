@@ -539,6 +539,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Pyor](https://pyor.review)** – GitHub pull request review that groups the diff by importance and adds AI hints when you ask, with your own AI key or coding agent; free for your own repositories.
 
 ---
+- **[PR Rulebook](https://github.com/ofershap/pr-rulebook)** – Compiles your team's recurring, accepted PR review feedback into an evidence-backed rulebook for Cursor, Claude Code and CodeRabbit. Local-first and human-approved.
 
 ## Testing and QA
 
