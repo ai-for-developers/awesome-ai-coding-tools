@@ -539,6 +539,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Pyor](https://pyor.review)** – GitHub pull request review that groups the diff by importance and adds AI hints when you ask, with your own AI key or coding agent; free for your own repositories.
 
 ---
+- **[DeployReview](https://poe.com/DeployReview)** – AI code reviewer on Poe: paste code or a diff for senior-engineer-grade review focused on security, correctness, and performance, with severity-tagged findings and fix suggestions.
+- **[DiffExplainerHQ](https://poe.com/DiffExplainerHQ)** – Explains code diffs in plain on-call-engineer language, plus commit-message generation and incident-readable summaries.
 
 ## Testing and QA
 
@@ -635,6 +637,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[GitDiagram](https://gitdiagram.com/)** – Turn any GitHub repository into an interactive architecture diagram (replace "hub" with "diagram" in the URL), with a written explanation, Mermaid/PNG export and a free remote MCP server. Open-source (MIT).
 
 ---
+- **[LLMAuditor](https://poe.com/LLMAuditor)** – Audits llms.txt and agent-discovery files for developers and SEOs, checking structure, links, and completeness.
 
 ## Code Models
 
@@ -1016,6 +1019,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[HiAPI](https://hiapi.ai)** – Pay-as-you-go API key for image, video, audio and text models, with OpenAI-compatible text endpoints and async task APIs for media.
 
 ---
+- **[DeployCheck](https://x402-extract-service.onrender.com)** – Pre-deploy audit API for coding agents: link checking, llms.txt auditing, and HTTPS migration audits on up to 25 URLs per run, with a machine-readable pass/fail verdict. Free demo tier; $0.02 per paid call.
 
 ## MCP Servers and Directories
 
