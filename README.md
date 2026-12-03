@@ -279,6 +279,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Ladder](https://itsladder.dev)** – Free, open-source macOS workspace that runs Claude Code, Codex and ACP agents across many repos, with approvals, git worktrees and executable plans.
 - **[Open Max](https://github.com/Max17190/open-max)** – A high-performance, self-extensible terminal coding agent harness in Rust, optimized for prompt caching. The agent can write new tools and skills as files and call them on its next step. Works with any OpenAI-compatible, Anthropic, or local model. MIT.
 - **[Pilothouse](https://usepilothouse.com)** – Free, open-source (MIT) desktop app that runs Claude Code, Codex, Gemini CLI, Antigravity and opencode side by side in terminal tabs, with one inbox for their approvals, hand-off between agents when one hits its usage limit, and an iPhone app or browser to answer them away from the desk, end-to-end encrypted.
+- **[Ninja Builder](https://ninjabuilder.app)** – Desktop app (macOS, Windows, Linux) that runs the AI account you already have (Claude, ChatGPT/Codex, Gemini, GitHub Copilot, Cursor) or a local model via Ollama as a team of agents that plan, build and check work, with a live preview beside the chat, a built-in Git client with checkpoints, and MCP support. Closed source; paid ($4.99/month) with a 14-day free trial.
 
 ---
 
