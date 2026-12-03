@@ -1015,6 +1015,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Gemmein](https://gemmein.com/r/dir)** – Backend for web and mobile apps with sign-in, protected data, payments, and AI tools.
 - **[HiAPI](https://hiapi.ai)** – Pay-as-you-go API key for image, video, audio and text models, with OpenAI-compatible text endpoints and async task APIs for media.
 
+- **[PingCode AI](https://pingcode.ai/en)** – Unified API for Claude, GPT, Gemini, and other models, usable with Claude Code and Codex; includes usage tracking and pay-as-you-go pricing.
 ---
 
 ## MCP Servers and Directories
