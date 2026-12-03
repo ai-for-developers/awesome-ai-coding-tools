@@ -883,6 +883,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
 - **[gas](https://github.com/gilador/gas)** – Menu bar app and floating panel that show Claude Code, Codex and Grok plan usage limits and reset times. Free and open source.
 
+- **[Spyhop](https://github.com/leeleelee3264/spyhop)** – macOS board for running Claude Code, Codex and OMP sessions, showing per-session progress, sessions waiting for input, and AI topic grouping.
 ---
 
 ## AI Frameworks and SDKs
