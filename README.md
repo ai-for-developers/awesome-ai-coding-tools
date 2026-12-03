@@ -1109,6 +1109,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Klar](https://github.com/klar-run/klar)** – Local stdio MCP server (`klar-mcp`) and Claude Code plugin that add React chart components in plain SVG to a project: 110 charts and 12 example dashboards, light and dark, MIT.
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
+- **[BrewPage](https://brewpage.app)** – Connect to `https://brewpage.app/mcp` over Streamable HTTP to publish HTML, Markdown, files, JSON and KV data to shareable HTTPS links. Its 13 tools support anonymous publishing and optional OAuth. For local stdio, run `npx -y brewpage-mcp@3.0.0`.
 
 ---
 
