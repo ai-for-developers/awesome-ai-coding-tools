@@ -281,6 +281,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Pilothouse](https://usepilothouse.com)** – Free, open-source (MIT) desktop app that runs Claude Code, Codex, Gemini CLI, Antigravity and opencode side by side in terminal tabs, with one inbox for their approvals, hand-off between agents when one hits its usage limit, and an iPhone app or browser to answer them away from the desk, end-to-end encrypted.
 
 ---
+- [Amia](https://amia.to/) - Native macOS (Apple Silicon) and iPhone workspace that orchestrates Claude Code, Codex, Cursor, Grok Build, Antigravity, Muse Code, and its own agents as one crew, with Lock Screen approvals before irreversible actions, Vault-isolated credentials, and an optional Cloud computer (`brew install --cask amiahq/tap/amia`). Free with your own AI accounts.
 
 ## CLI Tools
 
