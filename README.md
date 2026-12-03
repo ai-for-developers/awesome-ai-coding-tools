@@ -930,6 +930,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Claude Code Local](https://github.com/nicedreamzapp/claude-code-local)** – MLX server for Apple Silicon that speaks the Anthropic Messages API, so the unmodified Claude Code CLI runs on local Gemma, Qwen and Llama models.
 - **[RAMen](https://getramenai.com/)** – Local llama.cpp server for coding agents such as Cline, Continue, Aider and OpenCode that saves every session to disk and reopens it in seconds after a restart.
 - **[Kapitsa](https://github.com/nace-ai/kapitsa)** – Open-source LLM inference engine for Apple silicon Macs (native Metal and Neural Engine) with OpenAI- and Anthropic-compatible APIs; `kapitsa opencode|claude|codex` starts a coding agent on a local model with one command.
+- **[Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD)** – Open-source (AGPL-3.0) desktop app for macOS, Windows and Linux that runs local models and serves them through an OpenAI-compatible API for coding agents and editors.
 
 ---
 
