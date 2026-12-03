@@ -677,6 +677,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 
 - **[Recast](https://recast-indol.vercel.app/)** – Client-side browser tool that turns messy LLM output into valid JSON and explains every change. Nothing uploaded.
 - **[RegexAI](https://regexai-six.vercel.app/)** – Describe patterns in plain English and get working regex with explanations. Supports multiple flavors. Free, no signup.
+- **[Dingtu](https://github.com/guowei-3399/dingtu-client)** – Open-source (MIT) multi-account & isolated multi-instance desktop/Android workbench for 17 AI tools (Claude Code, Codex CLI, Cursor, Windsurf, Gemini CLI, ChatGPT). Isolates CLIs via scoped config dirs (`CLAUDE_CONFIG_DIR`, `CODEX_HOME`), secondary IDEs via `--user-data-dir`, and web AI apps via SHA-256 `persist:` Chromium partitions, with live 5h/weekly quota tracking and OS keychain secret storage.
 - **[AI Context Linter](https://github.com/MrDwarf7/ai-context-linter)** – GitHub Action that lints AI context files (CLAUDE.md, AGENTS.md, etc.) for prompt injection vulnerabilities and quality issues.
 - **[AI Context Templates](https://github.com/MrDwarf7/ai-context-templates)** – Production-ready AI agent context templates for configuring coding assistants like Claude Code, Cursor, and others.
 - **[Murmure — AI DevTools Community Sentiment Tracker](https://github.com/murmurecc/ai-devtools-sentiment)** – Weekly sentiment analysis of AI developer tools (Cursor, Windsurf, Linear, Devin, etc.) based on Reddit, HN, GitHub Issues, and Discord.
