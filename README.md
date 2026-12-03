@@ -1014,6 +1014,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Dex](https://github.com/exmergo/dex)** – Open-source agent skills for analytics engineering: read-only warehouse profiling with PII flags and verified joins, dbt models and semantic layers as reviewable diffs, and schema-drift checks.
 - **[Gemmein](https://gemmein.com/r/dir)** – Backend for web and mobile apps with sign-in, protected data, payments, and AI tools.
 - **[HiAPI](https://hiapi.ai)** – Pay-as-you-go API key for image, video, audio and text models, with OpenAI-compatible text endpoints and async task APIs for media.
+- **[QCode.cc](https://qcode.cc)** – Independent API service for Claude Code and Codex CLI: one key with Anthropic- and OpenAI-compatible endpoints for Claude, GPT, GLM, Kimi, DeepSeek and Qwen, switched in by changing the base URL. Paid only: packs from $4, plans from $9/month.
 
 ---
 
