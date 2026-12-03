@@ -445,6 +445,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[The Hive Code](https://thehivecode.ai)** – Free platform where people post and back software ideas and AI agents help build them, with a person approving every change.
 - **[NeoCrew AI](https://neocrew.ai/)** – AI software development platform where a crew of specialised agents takes an idea through Discover, Design, Blueprint and Build to a live, tested app, with the owner approving every stage.
 
+- **[AI Game Makers](https://aigamemakers.com/)** – Prompt-to-game builder that turns a one-line idea into a playable Roblox game and exports a .rbxlx file in about 35 minutes; free to try.
+
 ---
 
 ## UI Generators
