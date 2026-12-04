@@ -537,6 +537,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[verifair](https://github.com/romanzdk/verifair)** – Self-hosted place where coding agents publish change reports (intent, evidence, verification) and people comment, sign and approve them. Open source (MIT).
 - **[RevHive](https://github.com/jovian-zhibai/RevHive)** – CLI and GitHub App that runs nine specialised reviewers over one diff (security, performance, logic, tests, style, refactor, docs, repo context, fix suggestions), then merges duplicates and arbitrates conflicting verdicts. Bring your own model endpoint — a self-hosted gateway or Ollama keeps the diff inside your network. Source-available under BSL 1.1; `pip install revhive-ai`.
 - **[Pyor](https://pyor.review)** – GitHub pull request review that groups the diff by importance and adds AI hints when you ask, with your own AI key or coding agent; free for your own repositories.
+- **[bylines](https://github.com/kaamura-ai/bylines)** – Verifies AI agent work by replaying session transcripts (Claude Code, Codex, Gemini CLI/Antigravity, Grok Build) and posting a pass/fail attestation verdict on pull requests.
 
 ---
 
@@ -1119,4 +1120,4 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Awesome AI Tools](https://github.com/mahseema/awesome-ai-tools)** – General AI tools for various applications.
 - **[Awesome AI Agents](https://github.com/aylar-ghezelbash/awesome-ai-agents)** – AI agents for automation and development.
 - **[Altern](https://altern.ai)** – AI tool discovery platform.
-- **[DevTools Directory](https://devtools.directory)** – Directory of trending dev tools.
+- - **[DevTools Directory](https://devtools.directory)** – Directory of trending dev tools.
