@@ -882,6 +882,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Casama](https://casama.ai)** – AI teammates that run code on their own sandboxed Linux computers and can hand coding tasks to Claude Code, Codex or Cursor, with approval before risky actions, a CLI, a TypeScript client and a docs MCP server.
 - **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
 - **[gas](https://github.com/gilador/gas)** – Menu bar app and floating panel that show Claude Code, Codex and Grok plan usage limits and reset times. Free and open source.
+- **[AI Production Cost & Reverse-Budget Calculator](https://github.com/NavidixStudio/ai-production-budget-calculator)** – Free zero-dependency MIT single-file web app synced with OpenRouter's live `/api/v1/models` API to estimate Cursor/Claude Code sprints and 480p–4K AI video/photo budgets, model the 720p→4K upscale hack, reverse-plan any dollar cap, and export PNG receipts.
 
 ---
 
