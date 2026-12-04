@@ -387,6 +387,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[tagteam](https://github.com/MHRabea/tagteam)** – Open-source CLI that hands a coding task between Claude Code, Codex, and Claude Code on other providers via a structured handoff (task, done, next action, constraints, tests). Handoffs record git state so the next agent is warned about drift, and path constraints are checked against the diff with a CI-friendly exit code. MCP server + Claude Code hooks. Apache-2.0.
 
 ---
+- **[Codo](https://github.com/DomaAI/Codo)** – Open-source terminal agent and desktop app that runs Claude Code, Codex, Gemini CLI, any API or a local model in one conversation; when one plan hits its limit, the next agent finishes the turn. Free.
 
 ## App Builders
 
