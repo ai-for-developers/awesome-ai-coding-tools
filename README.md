@@ -1111,6 +1111,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
 
 ---
+- **[Apify Web Intelligence MCP Servers](https://craftcamp1.github.io/apify-mcp-servers/)** – Five hosted Streamable HTTP MCP servers on Apify (OAuth or Bearer token, free monthly credit) for ATS job boards, domain contact/tech stack enrichment, Shopify catalogs, SEO & `llms.txt` audits, and iOS/Android app store intel.
 
 ## Related Lists
 
