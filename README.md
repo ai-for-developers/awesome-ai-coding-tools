@@ -638,6 +638,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 
 ## Code Models
 
+- **[AetherComputee](https://aethercomputee.com)** – Free OpenAI & Anthropic-compatible LLM API gateway (5M tokens/day, no card) serving DeepSeek V4.1 Flash, GLM 5.3 Flash, MiMo 2.6 Flash, GPT-6 Luna, and Claude Fable 5.2.
 - **[Claude (Anthropic)](https://www.anthropic.com/claude)** – Opus and Sonnet models dominate coding benchmarks in 2026; Claude Code is built on them.
 - **[GPT-5 (OpenAI)](https://openai.com/)** – Powers GitHub Copilot, Codex CLI, and ChatGPT coding workflows.
 - **[Gemini (Google)](https://deepmind.google/technologies/gemini/)** – Powers Google Code Assist, Gemini CLI, and Antigravity with 1M token context.
