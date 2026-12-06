@@ -882,6 +882,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Casama](https://casama.ai)** – AI teammates that run code on their own sandboxed Linux computers and can hand coding tasks to Claude Code, Codex or Cursor, with approval before risky actions, a CLI, a TypeScript client and a docs MCP server.
 - **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
 - **[gas](https://github.com/gilador/gas)** – Menu bar app and floating panel that show Claude Code, Codex and Grok plan usage limits and reset times. Free and open source.
+- **[Brello](https://brello.app)** – AI API spend tracking by end user and feature for OpenAI, Anthropic, Google AI Studio and Vertex AI, with margin, abnormal-usage and model-change alerts, weekly spend reports, and a metadata-only SDK that never receives prompts. Free plan available.
+- **[Brello AI Model EOL Calendar](https://eol.brello.app)** – Free, no-login calendar of AI model retirements, price changes, availability and token-limit changes across OpenAI, Anthropic, Google AI Studio and Google Vertex AI, with .ics and RSS subscription.
 
 ---
 
