@@ -884,7 +884,6 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[gas](https://github.com/gilador/gas)** – Menu bar app and floating panel that show Claude Code, Codex and Grok plan usage limits and reset times. Free and open source.
 - **[DidItReset](https://diditreset.com)** – Free web tracker of verified global Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No install or sign-up.
 
-
 ---
 
 ## AI Frameworks and SDKs
