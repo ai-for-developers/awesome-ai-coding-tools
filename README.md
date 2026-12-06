@@ -467,6 +467,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Orbital Supply](https://orbital.supply/?utm_source=awesome-ai-coding)** – Website prompts and code to paste into AI coding tools. Free tier available.
 - **[Brilliant](https://brilliant.design/)** – Free vector design tool with an MCP server, so Claude Code, Cursor, and Codex create and edit real, editable designs on a canvas you share with them.
 - **[Kite](https://kite.new/)** – Design tool your AI agents and your team share; agents connect via a hosted MCP server and draw editable layers. Free plan.
+- **[HiDesign](https://github.com/YujxZJCN/HiDesign)** – Open-source (Apache-2.0) prototyping workspace for product teams: go from product briefs and multiplayer Excalidraw wireframes to live, click-to-edit HTML prototypes with 35 built-in design systems, React + Vite export, and BYOK or local Claude Code / Codex CLI over MCP.
 
 ---
 ## Code Review and Refactoring
