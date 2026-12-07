@@ -614,6 +614,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[cartotree](https://github.com/kingluminance/cartotree)** – Local code index for coding agents: ranks which files to open first (BM25F over paths, exports, code and past commit messages), with evidence lines, peek and symbol links. CLI + MCP server; no LLM, no network.
 
 ---
+- **[godsagent-ace](https://github.com/DDG0808/godsagent-ace-mcp)** – Free cloud-hosted semantic codebase search, AST symbol outline, call-graph, and real-time workspace sync MCP server for Claude Code, Cursor, Codex CLI, Windsurf, and Cline (includes a zero-login live playground across 10.5M LOC of Dify, vLLM, LobeChat, etcd, and Netty).
 
 ## Documentation
 
