@@ -537,6 +537,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[verifair](https://github.com/romanzdk/verifair)** – Self-hosted place where coding agents publish change reports (intent, evidence, verification) and people comment, sign and approve them. Open source (MIT).
 - **[RevHive](https://github.com/jovian-zhibai/RevHive)** – CLI and GitHub App that runs nine specialised reviewers over one diff (security, performance, logic, tests, style, refactor, docs, repo context, fix suggestions), then merges duplicates and arbitrates conflicting verdicts. Bring your own model endpoint — a self-hosted gateway or Ollama keeps the diff inside your network. Source-available under BSL 1.1; `pip install revhive-ai`.
 - **[Pyor](https://pyor.review)** – GitHub pull request review that groups the diff by importance and adds AI hints when you ask, with your own AI key or coding agent; free for your own repositories.
+- **[Alcuin](https://github.com/yungSNAT/Alcuin)** – Open-source Rust CLI and MCP server that lets coding agents ask ChatGPT, or the OpenAI or Azure OpenAI API, to review code, and keeps each answer as a durable session.
 
 ---
 
@@ -612,6 +613,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)** – Self-hosted MCP server with a code index for coding agents (definitions, callers, change impact, PR history), plus shared long-term memory and document search, stored in ClickHouse.
 - **[jdx](https://mohammadmd1383.github.io/jdx/)** – CLI and MCP server that gives coding agents IDE answers about Java and Kotlin dependencies: members, single method bodies, usages, call hierarchy and API diffs, with bounded output to save context.
 - **[cartotree](https://github.com/kingluminance/cartotree)** – Local code index for coding agents: ranks which files to open first (BM25F over paths, exports, code and past commit messages), with evidence lines, peek and symbol links. CLI + MCP server; no LLM, no network.
+- **[GrievousGreps](https://github.com/yungSNAT/GrievousGreps)** – Open-source code graph for coding agents that maps functions and their callers, so an agent can check what a change reaches before it edits. A distribution of Trail-Code with its caller recall measured on public repositories.
 
 ---
 
