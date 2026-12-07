@@ -1112,6 +1112,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 
 ---
 
+- **[AINS Brain MCP](https://github.com/union-mate/ains-brain-sdk/tree/main/mcp)** – Hosted dated long-term memory MCP server (`npx -y ains-brain-mcp`) for Claude Code, Cursor, Windsurf, and any MCP client. Stores facts with verbatim `source_text`, supports `as_of` point-in-time recall, separates `update` vs `never_true` corrections, and offers free 1-call GDPR export/delete. Free sandbox key included.
+
 ## Related Lists
 
 - **[AI For Developers](https://aifordevelopers.org)** – Curated directory of AI dev tools.
