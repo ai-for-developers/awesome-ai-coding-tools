@@ -385,6 +385,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Orion Handoff](https://github.com/OrionArchitekton/orion-handoff)** – Local MIT CLI that saves bounded coding-agent task context in immutable revisions; the next session selects the task and reviews what is still uncertain before continuing, and handoff data never grants permission to act.
 - **[Glyph Rig](https://github.com/fru-dev3/glyph)** – Open-source zsh CLI that names every Claude Code, Codex and Antigravity session with a label, the project, the machine and the start time, and reports each agent's remaining quota.
 - **[tagteam](https://github.com/MHRabea/tagteam)** – Open-source CLI that hands a coding task between Claude Code, Codex, and Claude Code on other providers via a structured handoff (task, done, next action, constraints, tests). Handoffs record git state so the next agent is warned about drift, and path constraints are checked against the diff with a CI-friendly exit code. MCP server + Claude Code hooks. Apache-2.0.
+- **[Kane CLI](https://www.testmuai.com/kane-cli/)** – End-to-end testing agent for developers that tests web and mobile apps from plain English, in a real browser and on Android and iOS, and returns an evidence-backed pass or fail. An `--agent` flag switches output to NDJSON for Claude Code, Codex CLI, and Gemini CLI. Free to start.
 
 ---
 
@@ -592,6 +593,10 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Apex verify](https://github.com/apex-engine-dev/apex-verify)** – Checks whether an AI coding agent's change does what was asked: a second model writes checks from the task without seeing the change, proves they fail on the old code, and gives a verdict with evidence. CLI, GitHub Action and Claude Code plugin.
 - **[100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** – Free, open-source skill and CLI that makes coding agents state formal properties, run the checks, and record review evidence before reporting work done.
 - **[a11ied](https://github.com/hypothesi/a11ied)** – Accessibility testing for developers and coding agents: WCAG and ARIA lookup, axe scans, VoiceOver, NVDA, and TalkBack automation, and agent-driven WCAG audits with reports. CLI, Vitest matchers, MCP server, and Agent Skills. Free, MIT.
+- **[TestMu AI (Formerly LambdaTest)](https://www.testmuai.com/)** – Agentic AI Quality Engineering platform. Runs agentic testing for web and mobile apps on 3,000+ browsers and 50,000+ real devices, and for chat, voice, IVR, video, and image agents. Free plan available.
+- **[KaneAI](https://www.testmuai.com/kane-ai/)** – End-to-end testing agent that plans, authors, runs and evolves tests in natural language across web, mobile, API and database, then exports them to Selenium, Playwright or Appium code.
+- **[SmartUI](https://www.testmuai.com/visual-testing-tool/)** – Visual regression testing for web pages, mobile screens, Figma frames and PDFs. Compares each against an approved baseline and flags layout, color and font changes, ignoring anti-aliasing and dynamic content to cut false positives.
+- **[TestMu AI (Formerly LambdaTest) Accessibility Testing](https://www.testmuai.com/accessibility-testing/)** – Scans websites and native iOS and Android apps for WCAG 2.2, ADA, Section 508 and European Accessibility Act issues, on real devices and with screen readers. Adds checks to Selenium, Playwright and Cypress tests, plus an Accessibility DevTools browser extension.
 
 ---
 
@@ -944,7 +949,6 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Terraform Cloud](https://www.terraform.io/cloud)** – IaC platform with AI-powered policy suggestions.
 - **[Spacelift](https://spacelift.io/)** – AI-powered infrastructure automation with policy as code.
 - **[Sysdig](https://sysdig.com/)** – Cloud security and monitoring with AI threat detection.
-- **[LambdaTest](https://www.lambdatest.com/)** – AI-powered cross-browser testing platform.
 - **[Infracost](https://www.infracost.io/)** – Cloud cost estimation in pull requests for Terraform/Pulumi.
 - **[Jenkins X](https://jenkins-x.io/)** – Cloud-native CI/CD with AI-enhanced automation.
 - **[DeployRamp](https://www.deployramp.com)** – AI-powered feature flagging platform that can automatically wrap PRs in feature flags.
@@ -959,6 +963,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Sandscale](https://sandscale.dev)** – Sandbox for AI coding agents: each run gets its own Firecracker microVM, with MCP support for Claude Code, Codex and Cursor and a TypeScript SDK. Free plan available.
 - **[Farna Control](https://github.com/farnalabs/farna-control)** – Self-hosted, air-gap capable Delivery Governance Platform: pipelines of agent, manual and human approval nodes with optional eval gates, run snapshots, and hash-chained audit events for governance decisions. Source-available (BUSL 1.1), free Community edition, alpha.
 - **[Vidai Control Room](https://vidaicontrol.com/platform/)** – AI gateway run inside your own network that puts Codex and other coding agents on any model under the same budgets, data masking and model rules; free Community edition.
+- **[HyperExecute](https://www.testmuai.com/hyperexecute/)** – AI-native test orchestration platform that runs existing Selenium, Playwright or Cypress suites up to 70% faster, with Auto-Split, Matrix and Hybrid modes, job priority labels, AI root cause analysis and auto-healing. Add one YAML file and run it from your CI.
+- **[Browser Cloud](https://www.testmuai.com/browser-cloud/)** – Scalable browser infrastructure for AI agents. Real Chrome sessions on remote servers, driven with Playwright, Puppeteer or Selenium, with stealth mode, session persistence, a localhost tunnel and recorded session replay.
 
 ---
 
@@ -1109,6 +1115,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Klar](https://github.com/klar-run/klar)** – Local stdio MCP server (`klar-mcp`) and Claude Code plugin that add React chart components in plain SVG to a project: 110 charts and 12 example dashboards, light and dark, MIT.
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
+- **[TestMu AI (Formerly LambdaTest) MCP Server](https://www.testmuai.com/mcp/)** – Remote MCP server that connects Claude, Cursor, VS Code and other MCP clients to HyperExecute, Automation, SmartUI, Accessibility and Test Manager, so you can run, debug and triage tests from the IDE. Streamable HTTP with OAuth sign-in.
 
 ---
 
