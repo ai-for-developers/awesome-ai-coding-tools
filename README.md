@@ -540,6 +540,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 
 ---
 
+- **[Grok-map](https://github.com/Aadithya-kl/grokmap)** – Maps AI comprehension debt from git history and pays it down with quick quizzes from your coding agent.
+
 ## Testing and QA
 
 - **[Playwright](https://playwright.dev/)** – Microsoft's end-to-end testing framework (often used with AI-powered test generation).
