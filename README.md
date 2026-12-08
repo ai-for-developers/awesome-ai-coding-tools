@@ -885,6 +885,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 
 ---
 
+- **[disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding)** – Coding-agent skill pack for non-engineers: a Define/Plan/Build/Verify loop, stakes tiers, and behavioural tests that refuse to ship past a failed check.
+
 ## AI Frameworks and SDKs
 
 - **[LangChain](https://www.langchain.com/)** – The most popular framework for building LLM-powered applications with chains, agents, and retrieval.
