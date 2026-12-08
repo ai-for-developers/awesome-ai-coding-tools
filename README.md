@@ -881,6 +881,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[FreeAITokens](https://freeaitokens.co)** – Local endpoint and desktop app that routes each request across the free tiers of AI providers and fails over when one hits its limit.
 - **[Casama](https://casama.ai)** – AI teammates that run code on their own sandboxed Linux computers and can hand coding tasks to Claude Code, Codex or Cursor, with approval before risky actions, a CLI, a TypeScript client and a docs MCP server.
 - **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
+- **[gas](https://github.com/gilador/gas)** – Menu bar app and floating panel that show Claude Code, Codex and Grok plan usage limits and reset times. Free and open source.
 
 ---
 
@@ -1108,7 +1109,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Klar](https://github.com/klar-run/klar)** – Local stdio MCP server (`klar-mcp`) and Claude Code plugin that add React chart components in plain SVG to a project: 110 charts and 12 example dashboards, light and dark, MIT.
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
-- **[mozg-ai-relay](https://github.com/DoctorMozg/mozg-ai-relay)** – Local broker with an MCP server that lets Claude Code (one or more accounts), Codex, Pi and OpenCode agents message each other by name, with route rules, hop limits and human approval for work-to-personal messages. MIT, Python standard library only.
+- **[mozg-ai-relay](https://github.com/DoctorMozg/mozg-ai-relay)** – Local broker with an MCP server that lets Claude Code (one or more accounts), Codex, Pi and OpenCode agents message each other by name, with route rules, hop limits and optional operator approval for cross-zone messages. AGPL-3.0-only, Python standard library only.
 
 ---
 
