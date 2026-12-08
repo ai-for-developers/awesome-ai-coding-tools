@@ -1110,6 +1110,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
 
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** – MIT-licensed MCP servers (`npx -y @imba_wallet/agent-mcp-docs@0.1.5`), Claude Code plugin, and Agent Skill for Ed25519 prepaid spend-only virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and ~20,000 gift cards with zero crypto-withdrawal endpoints. Hosted keyless read-only docs endpoint at `https://imbawallet.com/mcp/docs` and spend endpoint at `https://imbawallet.com/mcp/spend`.
+
 ---
 
 ## Related Lists
