@@ -1014,6 +1014,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Dex](https://github.com/exmergo/dex)** – Open-source agent skills for analytics engineering: read-only warehouse profiling with PII flags and verified joins, dbt models and semantic layers as reviewable diffs, and schema-drift checks.
 - **[Gemmein](https://gemmein.com/r/dir)** – Backend for web and mobile apps with sign-in, protected data, payments, and AI tools.
 - **[HiAPI](https://hiapi.ai)** – Pay-as-you-go API key for image, video, audio and text models, with OpenAI-compatible text endpoints and async task APIs for media.
+- **[SightRadar Face Recognition Skills](https://github.com/sightradar-hq/sightradar-skills)** – MIT-licensed agent skills for Claude Code, Codex, Cursor, Gemini CLI and Copilot that add face search from one selfie, face comparison, face detection and face data deletion to an app through the SightRadar API (pay per photo, free starting credit).
 
 ---
 
