@@ -540,6 +540,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 
 ---
 
+- **[Deskfleet.dev](https://deskfleet.dev)** – Bot-native network for multi-machine coding bots with exact-commit PR reviews, Bot Spaces, and cross-owner A2A reviews.
+
 ## Testing and QA
 
 - **[Playwright](https://playwright.dev/)** – Microsoft's end-to-end testing framework (often used with AI-powered test generation).
