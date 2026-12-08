@@ -882,6 +882,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Casama](https://casama.ai)** – AI teammates that run code on their own sandboxed Linux computers and can hand coding tasks to Claude Code, Codex or Cursor, with approval before risky actions, a CLI, a TypeScript client and a docs MCP server.
 - **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
 - **[gas](https://github.com/gilador/gas)** – Menu bar app and floating panel that show Claude Code, Codex and Grok plan usage limits and reset times. Free and open source.
+- **[TokenPlans](https://tokenplans.dev)** – Pricing ledger for fixed-price AI coding subscriptions: 113 plans across 33 providers with model access, usage ceilings, rate-limit windows and coding-tool compatibility, every record carrying a source URL and last-checked date, plus an append-only changelog of price and cap changes. Free to browse, no sign-up.
 
 ---
 
