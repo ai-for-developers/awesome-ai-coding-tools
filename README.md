@@ -592,6 +592,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Apex verify](https://github.com/apex-engine-dev/apex-verify)** – Checks whether an AI coding agent's change does what was asked: a second model writes checks from the task without seeing the change, proves they fail on the old code, and gives a verdict with evidence. CLI, GitHub Action and Claude Code plugin.
 - **[100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** – Free, open-source skill and CLI that makes coding agents state formal properties, run the checks, and record review evidence before reporting work done.
 - **[a11ied](https://github.com/hypothesi/a11ied)** – Accessibility testing for developers and coding agents: WCAG and ARIA lookup, axe scans, VoiceOver, NVDA, and TalkBack automation, and agent-driven WCAG audits with reports. CLI, Vitest matchers, MCP server, and Agent Skills. Free, MIT.
+- [oleg-x402-tools](https://x402.fored.id/mcp) - Remote Streamable HTTP MCP server & x402 v2 pay-per-call (Base USDC) suite with 89 deterministic security, DNS/TLS, OpenAPI, IaC, Web3, and supply-chain verification endpoints ([GitHub](https://github.com/foredstudio/oleg-x402-tools)).
 
 ---
 
