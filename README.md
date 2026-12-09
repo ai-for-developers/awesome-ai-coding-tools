@@ -1000,6 +1000,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Caelo](https://github.com/arthi-arumugam-git/caelo)** – Free, local, MIT-licensed security scanner for AI-built apps. Finds exposed API keys, Supabase service-role keys, secrets leaked to the browser bundle, open Firebase rules, missing Supabase RLS, and committed .env files. Runs as a CLI, an MCP server (roast_project), and a GitHub Action.
 - **[CybeDefend](https://github.com/CybeDefend/cybedefend)** – Open source Snyk alternative: one command in your coding agent runs SAST, SCA and secrets scanners, then the agent hunts business logic flaws and proves each with an exploit test.
 - **[Bravos](https://www.bugb.io/bravos)** – Commercial CLI and plugins for Claude Code, Codex, Copilot, Cursor, and Gemini CLI, built on GuardLink, that drive your own coding agent through the threat model and authorized pentests against targets you own to test which declared exposures are exploitable, keeping a retest for each fix. Runs locally. Free for one researcher in one repository; PR gating, SAST, and the code graph are on the paid Team plan.
+- **[Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)** – Open-source deterministic scanner for AI agent code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangGraph, CrewAI and more) that finds reliability gaps like vague tool descriptions, missing timeouts and missing guardrails, with SARIF output and optional LLM-generated fixes.
+- **[Agent Network Access Probe](https://github.com/trustabl/agent-network-access-probe)** – Runs agent tools in an OpenShell or Docker sandbox, records the network destinations they reach, and drafts a least-privilege network policy from that evidence.
 
 ---
 
@@ -1109,6 +1111,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Klar](https://github.com/klar-run/klar)** – Local stdio MCP server (`klar-mcp`) and Claude Code plugin that add React chart components in plain SVG to a project: 110 charts and 12 example dashboards, light and dark, MIT.
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
+- **[Agent Reliability Skills](https://github.com/trustabl/agent-reliability-skills)** – MCP server that detects the agent SDKs a repo uses and generates a Claude Code SKILL.md with reliability rules for those SDKs; works with Claude Code, Cursor and Claude Desktop.
 
 ---
 
