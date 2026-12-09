@@ -537,6 +537,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[verifair](https://github.com/romanzdk/verifair)** – Self-hosted place where coding agents publish change reports (intent, evidence, verification) and people comment, sign and approve them. Open source (MIT).
 - **[RevHive](https://github.com/jovian-zhibai/RevHive)** – CLI and GitHub App that runs nine specialised reviewers over one diff (security, performance, logic, tests, style, refactor, docs, repo context, fix suggestions), then merges duplicates and arbitrates conflicting verdicts. Bring your own model endpoint — a self-hosted gateway or Ollama keeps the diff inside your network. Source-available under BSL 1.1; `pip install revhive-ai`.
 - **[Pyor](https://pyor.review)** – GitHub pull request review that groups the diff by importance and adds AI hints when you ask, with your own AI key or coding agent; free for your own repositories.
+- **[GitBills](https://github.com/fitzss/gitbills)** – Zero-dependency MIT PR security X-Ray (14 rules), `AGENTS.md` policy gate, and zero-network `bwrap` fail-before/pass-after execution proofs for coding agents; ships as a Python/Node CLI, GitHub Action, local stdio MCP, and remote Streamable-HTTP MCP (`https://gitbills.com/mcp`, `v0.11.2`).
 
 ---
 
