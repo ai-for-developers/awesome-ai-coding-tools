@@ -633,6 +633,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[PolicyAI](https://policy-ai-alpha.vercel.app)** – AI-powered legal document generator. Creates GDPR & CCPA compliant Privacy Policy, Terms of Service, and Cookie Policy for developer products in 60 seconds. Free tier available.
 - **[notabene](https://github.com/z29k/notabene)** – Self-hosted docs viewer with Google-Docs-style comments and a human-agent review loop that turns comments into source edits.
 - **[GitDiagram](https://gitdiagram.com/)** – Turn any GitHub repository into an interactive architecture diagram (replace "hub" with "diagram" in the URL), with a written explanation, Mermaid/PNG export and a free remote MCP server. Open-source (MIT).
+- **[RepoLens](https://github.com/CHAPIBUNNY/repolens)** – Open-source CLI, GitHub Action, MCP server and VS Code extension that scans a repository and regenerates its architecture docs on every push (Markdown, Notion, Confluence, GitHub Wiki, Obsidian). Deterministic by default, with optional AI summaries grounded in the dependency graph (GitHub Models, OpenAI, Anthropic, Google, Azure, Ollama). Free and open source (MIT).
 
 ---
 
