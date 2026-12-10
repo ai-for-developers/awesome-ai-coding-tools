@@ -560,6 +560,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Parasoft](https://www.parasoft.com/)** – AI-enhanced testing suite covering static analysis, unit testing, and API testing.
 - **[Rainforest QA](https://www.rainforestqa.com/)** – AI-assisted testing with crowd-sourced manual testing.
 - **[Codeflash](https://www.codeflash.ai/)** – AI-powered Python performance optimization and benchmarking.
+- **[AI Slop Checker](https://www.npmjs.com/package/@lazynext/ai-slop-checker)** – Deterministic scanner that catches AI-writing tells and AI-default visual design tics in text, HTML or a whole project tree, returning a 0–100 quality score with per-finding evidence; also a hosted checker and an MCP server. Free to scan, MIT-licensed.
 - **[Wopee.io](https://wopee.io)** – Autonomous visual regression testing with Playwright/Cypress integration.
 - **[Prompt Evaluator](https://prompt-evaluator.vercel.app)** – Web-based prompt and workflow QA tool. Evaluate, compare, and audit AI prompt outputs and workflow quality.
 - **[BenchGen](https://benchgen.com)** – AI agent benchmarking and evaluation platform. Score agent runs across tool-call accuracy, goal completion, and skill coverage, then export filtered trajectories for fine-tuning.
