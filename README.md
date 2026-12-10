@@ -446,6 +446,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[NeoCrew AI](https://neocrew.ai/)** – AI software development platform where a crew of specialised agents takes an idea through Discover, Design, Blueprint and Build to a live, tested app, with the owner approving every stage.
 
 ---
+- **[Krut AI](https://krut.ai)** – Describe a web app in plain English and get a full-stack Next.js app with Google sign-in and PostgreSQL, published with HTTPS on a krut.ai address or your own domain; the free plan includes one published app with a custom domain.
 
 ## UI Generators
 
