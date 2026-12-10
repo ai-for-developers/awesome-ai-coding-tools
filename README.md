@@ -467,6 +467,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Orbital Supply](https://orbital.supply/?utm_source=awesome-ai-coding)** – Website prompts and code to paste into AI coding tools. Free tier available.
 - **[Brilliant](https://brilliant.design/)** – Free vector design tool with an MCP server, so Claude Code, Cursor, and Codex create and edit real, editable designs on a canvas you share with them.
 - **[Kite](https://kite.new/)** – Design tool your AI agents and your team share; agents connect via a hosted MCP server and draw editable layers. Free plan.
+- **[MicroKit](https://github.com/henriquegpb/microkit)** – Agent skill that audits a React UI for missing interaction feedback (async buttons with no pending state, unguarded destructive actions, tabs that jump, numbers that snap) and installs matching components from its free MIT shadcn registry, wired to your real actions. Install with `npx skills add henriquegpb/microkit`.
 
 ---
 ## Code Review and Refactoring
