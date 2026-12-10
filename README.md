@@ -612,6 +612,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)** – Self-hosted MCP server with a code index for coding agents (definitions, callers, change impact, PR history), plus shared long-term memory and document search, stored in ClickHouse.
 - **[jdx](https://mohammadmd1383.github.io/jdx/)** – CLI and MCP server that gives coding agents IDE answers about Java and Kotlin dependencies: members, single method bodies, usages, call hierarchy and API diffs, with bounded output to save context.
 - **[cartotree](https://github.com/kingluminance/cartotree)** – Local code index for coding agents: ranks which files to open first (BM25F over paths, exports, code and past commit messages), with evidence lines, peek and symbol links. CLI + MCP server; no LLM, no network.
+- **[cocomem](https://github.com/cocoindex-io/cocomem)** – Local search over the session history of Claude Code, Codex, Gemini CLI, opencode and Cursor: SQLite FTS5 over the logs the agents already write to disk, plus read-only SQL over sessions, turns, file touches and commands. CLI + MCP server; no model, no cloud.
 
 ---
 
