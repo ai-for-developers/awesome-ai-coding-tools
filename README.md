@@ -444,6 +444,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Kliv](https://kliv.dev)** – AI web app builder that turns a chat description into a working, hosted web app with database, sign-in and payments built in.
 - **[The Hive Code](https://thehivecode.ai)** – Free platform where people post and back software ideas and AI agents help build them, with a person approving every change.
 - **[NeoCrew AI](https://neocrew.ai/)** – AI software development platform where a crew of specialised agents takes an idea through Discover, Design, Blueprint and Build to a live, tested app, with the owner approving every stage.
+- **[Forge](https://app.1forgen.site)** – Describe a site in plain language and an agent plans, writes and builds a multi-page React site, then publishes it from a Cloudflare Worker with one click; edit by talking, switch the live site back to an earlier version or export the full source. 5 free credits at sign-up, no card needed; [source available](https://github.com/pixie-agent/forge) under PolyForm Noncommercial.
 
 ---
 
