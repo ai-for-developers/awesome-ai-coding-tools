@@ -882,6 +882,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Casama](https://casama.ai)** – AI teammates that run code on their own sandboxed Linux computers and can hand coding tasks to Claude Code, Codex or Cursor, with approval before risky actions, a CLI, a TypeScript client and a docs MCP server.
 - **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
 - **[gas](https://github.com/gilador/gas)** – Menu bar app and floating panel that show Claude Code, Codex and Grok plan usage limits and reset times. Free and open source.
+- **[GameSkill](https://gameskill.dev/game-feel-skill)** – 33 MIT game-feel, 3D combat, and roguelike Agent Skills (`SKILL.md` + zero-dependency ES module kits) paired with 28 live 60fps browser sandboxes for Godot 4, Unity, and Web/TypeScript; installs via `npx skills add gdfsdjj145/awesome-game-skill` across Claude Code, Codex, Cursor, Gemini CLI, and Antigravity (optional Pro packs for full multi-engine source, 12 2D shaders & 89 WAVs).
 
 ---
 
