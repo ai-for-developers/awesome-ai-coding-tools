@@ -959,6 +959,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Sandscale](https://sandscale.dev)** – Sandbox for AI coding agents: each run gets its own Firecracker microVM, with MCP support for Claude Code, Codex and Cursor and a TypeScript SDK. Free plan available.
 - **[Farna Control](https://github.com/farnalabs/farna-control)** – Self-hosted, air-gap capable Delivery Governance Platform: pipelines of agent, manual and human approval nodes with optional eval gates, run snapshots, and hash-chained audit events for governance decisions. Source-available (BUSL 1.1), free Community edition, alpha.
 - **[Vidai Control Room](https://vidaicontrol.com/platform/)** – AI gateway run inside your own network that puts Codex and other coding agents on any model under the same budgets, data masking and model rules; free Community edition.
+- **[MCP wire check](https://github.com/epistemedeus/mcp-wire-check)** – GitHub Action that scores one public HTTPS URL for MCP, x402, A2A, and llms.txt size.
 
 ---
 
