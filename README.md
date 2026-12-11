@@ -1109,6 +1109,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Klar](https://github.com/klar-run/klar)** – Local stdio MCP server (`klar-mcp`) and Claude Code plugin that add React chart components in plain SVG to a project: 110 charts and 12 example dashboards, light and dark, MIT.
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
+- **[StarVeil AI](https://starveilai.com/agents)** – Remote Streamable HTTP MCP server (`https://starveilai.com/api/mcp`, OAuth 2.1) and 6 MIT Agent Skills (`npx skills add gdfsdjj145/starveil-comic-skill`) that turn coding agents into a comic & dev-changelog strip studio: 5 skills run 100% offline (turning `git log`/PRs into 4-panel release comics, script-to-panel blueprints, and `0..1` bounding-box QA), with free first rendered page and edit trial.
 
 ---
 
