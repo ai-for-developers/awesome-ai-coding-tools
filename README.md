@@ -883,6 +883,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
 - **[gas](https://github.com/gilador/gas)** – Menu bar app and floating panel that show Claude Code, Codex and Grok plan usage limits and reset times. Free and open source.
 
+- **[BrainStack](https://brainstack.pages.dev)** – Free brain file generator and copy-paste templatesthat give AI coding tools persistent rules, memory, and project context (CLAUDE.md, GEMINI.md, AGENTS.md, Cursor rules, Copilot instructions).
 ---
 
 ## AI Frameworks and SDKs
