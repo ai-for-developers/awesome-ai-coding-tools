@@ -1120,3 +1120,4 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Awesome AI Agents](https://github.com/aylar-ghezelbash/awesome-ai-agents)** – AI agents for automation and development.
 - **[Altern](https://altern.ai)** – AI tool discovery platform.
 - **[DevTools Directory](https://devtools.directory)** – Directory of trending dev tools.
+- **[AI Coder's Library](https://github.com/caglarsu/ai-coders-library)** – Curated directory of 200+ skills, coding agents, tools and local models for AI-assisted coding, with install steps.
