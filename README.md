@@ -467,6 +467,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Orbital Supply](https://orbital.supply/?utm_source=awesome-ai-coding)** – Website prompts and code to paste into AI coding tools. Free tier available.
 - **[Brilliant](https://brilliant.design/)** – Free vector design tool with an MCP server, so Claude Code, Cursor, and Codex create and edit real, editable designs on a canvas you share with them.
 - **[Kite](https://kite.new/)** – Design tool your AI agents and your team share; agents connect via a hosted MCP server and draw editable layers. Free plan.
+- **[LGUI](https://github.com/LumioGames/LGUI)** – Engine-independent game UI framework built for AI coding agents (Claude Code, Codex, Cursor, OpenCode, DSH) with CLI checks, headless multi-viewport screenshot verification, and one-command export to Web or Unity (source-available, free for commercial games).
 
 ---
 ## Code Review and Refactoring
