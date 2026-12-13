@@ -1120,3 +1120,4 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Awesome AI Agents](https://github.com/aylar-ghezelbash/awesome-ai-agents)** – AI agents for automation and development.
 - **[Altern](https://altern.ai)** – AI tool discovery platform.
 - **[DevTools Directory](https://devtools.directory)** – Directory of trending dev tools.
+- **[Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)** – Free tiers, trial credits and no-cost quotas of LLM and model APIs, each provider entry dated and sourced; JSON API and MCP server.
