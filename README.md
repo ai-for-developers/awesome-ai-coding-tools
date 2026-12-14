@@ -1000,6 +1000,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Caelo](https://github.com/arthi-arumugam-git/caelo)** – Free, local, MIT-licensed security scanner for AI-built apps. Finds exposed API keys, Supabase service-role keys, secrets leaked to the browser bundle, open Firebase rules, missing Supabase RLS, and committed .env files. Runs as a CLI, an MCP server (roast_project), and a GitHub Action.
 - **[CybeDefend](https://github.com/CybeDefend/cybedefend)** – Open source Snyk alternative: one command in your coding agent runs SAST, SCA and secrets scanners, then the agent hunts business logic flaws and proves each with an exploit test.
 - **[Bravos](https://www.bugb.io/bravos)** – Commercial CLI and plugins for Claude Code, Codex, Copilot, Cursor, and Gemini CLI, built on GuardLink, that drive your own coding agent through the threat model and authorized pentests against targets you own to test which declared exposures are exploitable, keeping a retest for each fix. Runs locally. Free for one researcher in one repository; PR gating, SAST, and the code graph are on the paid Team plan.
+- **[skill-xray](https://github.com/yashgupta-11/skill-xray)** – Open-source (Apache-2.0) npm CLI that scans agent skills, MCP servers and configs, and Claude Code or Codex plugins before install, diffs two versions for newly added risk, and runs as a Claude Code install hook or in CI with SARIF output; optional model review and macOS sandbox.
 
 ---
 
