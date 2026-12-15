@@ -1109,6 +1109,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Klar](https://github.com/klar-run/klar)** – Local stdio MCP server (`klar-mcp`) and Claude Code plugin that add React chart components in plain SVG to a project: 110 charts and 12 example dashboards, light and dark, MIT.
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
+- **[Atlas Cloud MCP Server](https://github.com/AtlasCloudAI/mcp-server)** – MCP server that lets Claude Code, Codex, Cursor and other MCP clients generate images and video and call LLMs from Atlas Cloud's 300+ model catalog, with per-model parameter checks and a `dry_run` option before paid requests. Remote endpoint `https://mcp.atlascloud.ai/mcp` (OAuth) or local via `npx -y atlascloud-mcp`; free credits to start.
 
 ---
 
