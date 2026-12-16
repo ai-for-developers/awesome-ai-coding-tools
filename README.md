@@ -913,8 +913,9 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Standard Compute](https://standardcompute.com)** – Cost-optimized, OpenAI- and Anthropic-compatible LLM API for coding agents that sends each step to the cheapest capable model, with automatic fallback, opt-in Europe/US processing rules, and no prompt storage or training.
 - **[Kaeso](https://kaeso.app)** – MIT-licensed, self-hosted AI gateway in Rust. Apps call one OpenAI- and Anthropic-compatible API; Kaeso checks the key, the model and the limits, then sends the request to the user's own model-provider accounts.
 
----
 - **[GenMagic](https://genmagic.co/developers)** – OpenAI-compatible SDK (`npm i genmagic`, `pip install genmagic`), CLI, and remote MCP server giving coding agents and apps access to 450+ image, video, editable SVG, speech, music, and text models on one pay-as-you-go API key.
+
+---
 
 ## Local LLM Tools
 
