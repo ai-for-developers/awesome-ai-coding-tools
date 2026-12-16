@@ -592,6 +592,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Apex verify](https://github.com/apex-engine-dev/apex-verify)** – Checks whether an AI coding agent's change does what was asked: a second model writes checks from the task without seeing the change, proves they fail on the old code, and gives a verdict with evidence. CLI, GitHub Action and Claude Code plugin.
 - **[100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** – Free, open-source skill and CLI that makes coding agents state formal properties, run the checks, and record review evidence before reporting work done.
 - **[a11ied](https://github.com/hypothesi/a11ied)** – Accessibility testing for developers and coding agents: WCAG and ARIA lookup, axe scans, VoiceOver, NVDA, and TalkBack automation, and agent-driven WCAG audits with reports. CLI, Vitest matchers, MCP server, and Agent Skills. Free, MIT.
+- **[lighthouse-optimizer](https://github.com/M-Alaa-Shanwani/lighthouse-optimizer)** – Open-source agent skill and zero-dependency Node.js runner for closed-loop Lighthouse audits across Performance, Accessibility, Best Practices, and SEO on mobile and desktop. Works with Claude Code, Codex, and SKILL.md agents. Free, MIT.
 
 ---
 
