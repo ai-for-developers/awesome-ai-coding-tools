@@ -1109,6 +1109,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Klar](https://github.com/klar-run/klar)** – Local stdio MCP server (`klar-mcp`) and Claude Code plugin that add React chart components in plain SVG to a project: 110 charts and 12 example dashboards, light and dark, MIT.
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
+- **[USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp)** – Zero-API-key hosted Streamable HTTP (`https://mcpmails.com/mcp/physical`, 19 tools), zero-dependency stdio CLI (`npx -y github:FlicLabs/usps-mail-mcp`), and MIT Agent Skill for verifying US addresses, rendering 300 DPI proofs, and sending real USPS postcards ($1.99), First-Class letters ($2.49), Handwritten Letters with real Forever stamps ($5.99), Certified Mail with Electronic Return Receipt ($12.99), and EDDM drops via Stripe Checkout or HTTP x402 Base USDC (Official MCP Registry: `com.mcpmails/usps-certified-handwritten-postcards`).
 
 ---
 
