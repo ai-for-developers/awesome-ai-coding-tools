@@ -469,6 +469,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Kite](https://kite.new/)** – Design tool your AI agents and your team share; agents connect via a hosted MCP server and draw editable layers. Free plan.
 
 ---
+- **[Silt](https://silt.app/)** - Design on your live React app while Claude Code, Codex or Cursor edit the real code; parallel agents, and a GitHub pull request with before and after screenshots. Free plan.
 ## Code Review and Refactoring
 
 - **[AICodeSlopMonitor](https://slopcodemonitor.ai/)** – Detects low-quality and AI-generated code patterns to help developers review and improve codebases.
