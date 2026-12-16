@@ -1109,6 +1109,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Klar](https://github.com/klar-run/klar)** – Local stdio MCP server (`klar-mcp`) and Claude Code plugin that add React chart components in plain SVG to a project: 110 charts and 12 example dashboards, light and dark, MIT.
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
+- **[Moordeck](https://moordeck.com/ai)** – Local-first isolated Chromium browser workspaces for AI coding agents on macOS and Linux, featuring Zero-CDP Native IPC, 12-tool Local MCP, `mdk` CLI, deterministic Flows, and a keyless 5-tool remote Streamable HTTP MCP server (`https://moordeck.com/mcp`). Free tier with 5 local workspaces.
 
 ---
 
