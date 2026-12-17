@@ -594,6 +594,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[a11ied](https://github.com/hypothesi/a11ied)** – Accessibility testing for developers and coding agents: WCAG and ARIA lookup, axe scans, VoiceOver, NVDA, and TalkBack automation, and agent-driven WCAG audits with reports. CLI, Vitest matchers, MCP server, and Agent Skills. Free, MIT.
 
 ---
+- **[agentest](https://github.com/srpadmanabhuni/agentest)** – Open-source pytest-style test runner for AI agents: checks recorded OpenTelemetry traces offline and deterministically for wrong tool calls, skipped approvals and false success claims, with no LLM judge.
 
 ## Code Search and Navigation
 
