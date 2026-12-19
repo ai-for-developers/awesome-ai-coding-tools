@@ -281,6 +281,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Pilothouse](https://usepilothouse.com)** – Free, open-source (MIT) desktop app that runs Claude Code, Codex, Gemini CLI, Antigravity and opencode side by side in terminal tabs, with one inbox for their approvals, hand-off between agents when one hits its usage limit, and an iPhone app or browser to answer them away from the desk, end-to-end encrypted.
 
 ---
+- **[Lamsa Agent](https://github.com/atr7a/Lamsa)** – Open-source AI phone agent and mobile coding workspace for Android (no-root Accessibility & Shizuku automation, Plan/Build modes, BYOK, MCP). MIT
 
 ## CLI Tools
 
