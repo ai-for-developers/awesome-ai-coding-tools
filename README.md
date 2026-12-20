@@ -388,6 +388,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 
 ---
 
+- **[WinBelt](https://github.com/LexianLix/WinBelt)** – Native Rust runtime and AppContainer sandbox for coding agents on Windows.
+
 ## App Builders
 
 - **[Bolt.new](https://bolt.new)** – Build, edit, and deploy full-stack web apps in the browser using natural language with one-click deployment.
