@@ -1017,6 +1017,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 
 ---
 
+- **[MDBench](https://github.com/rz-apiflow-studio/mdbench)** – Open-source 504-scrape benchmark comparing 9 Web-to-Markdown APIs (Firecrawl, Jina, ScrapingBee, Tavily, Apify, ZenRows) on `o200k_base` token bloat and total LLM pipeline cost ([live dashboard](https://mdbench.continuumspec.com)).
+
 ## MCP Servers and Directories
 
 - **[MCP Server Finder](https://www.mcpserverfinder.com/servers)** – Discover and browse MCP servers.
