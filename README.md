@@ -77,6 +77,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 
 ---
 
+- **[Seb AI](https://sebaioffical.lovable.app/)** – AI assistant for coding help, text and image generation, and web search.
+
 ## Code Completion
 
 - **[GitHub Copilot](https://github.com/features/copilot)** – Industry-standard AI code completion across IDEs.
