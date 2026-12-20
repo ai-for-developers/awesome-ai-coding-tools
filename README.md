@@ -593,6 +593,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** – Free, open-source skill and CLI that makes coding agents state formal properties, run the checks, and record review evidence before reporting work done.
 - **[a11ied](https://github.com/hypothesi/a11ied)** – Accessibility testing for developers and coding agents: WCAG and ARIA lookup, axe scans, VoiceOver, NVDA, and TalkBack automation, and agent-driven WCAG audits with reports. CLI, Vitest matchers, MCP server, and Agent Skills. Free, MIT.
 
+- **[Perfloop](https://perfloop.ai)** – Finds performance regressions, concurrency and correctness bugs, and security flaws in your repos and proves each fix with paired benchmarks or a failing-before/passing-after test before opening a pull request. Remote MCP server for Claude Code, Codex, Cursor, VS Code, and ChatGPT.
+
 ---
 
 ## Code Search and Navigation
