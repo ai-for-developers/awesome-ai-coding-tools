@@ -444,6 +444,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Kliv](https://kliv.dev)** – AI web app builder that turns a chat description into a working, hosted web app with database, sign-in and payments built in.
 - **[The Hive Code](https://thehivecode.ai)** – Free platform where people post and back software ideas and AI agents help build them, with a person approving every change.
 - **[NeoCrew AI](https://neocrew.ai/)** – AI software development platform where a crew of specialised agents takes an idea through Discover, Design, Blueprint and Build to a live, tested app, with the owner approving every stage.
+- **[Blink](https://blink.new)** – AI app builder that turns prompts into full-stack web apps and native iOS/Android apps (Expo, React Native), with built-in database, auth, file storage and hosting, plus two-way GitHub sync. Free plan; paid plans from $25/month.
 
 ---
 
