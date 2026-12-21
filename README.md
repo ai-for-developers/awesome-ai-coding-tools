@@ -388,6 +388,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 
 ---
 
+- **[nib](https://github.com/getnib/nib)** – Minimal open-source agent harness with 12 primitives (chat=box, JSONL wakes, meters); `nib` CLI runs skill-using agents in Sailboxes. MIT.
+
 ## App Builders
 
 - **[Bolt.new](https://bolt.new)** – Build, edit, and deploy full-stack web apps in the browser using natural language with one-click deployment.
