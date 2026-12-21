@@ -387,6 +387,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[tagteam](https://github.com/MHRabea/tagteam)** – Open-source CLI that hands a coding task between Claude Code, Codex, and Claude Code on other providers via a structured handoff (task, done, next action, constraints, tests). Handoffs record git state so the next agent is warned about drift, and path constraints are checked against the diff with a CI-friendly exit code. MCP server + Claude Code hooks. Apache-2.0.
 
 ---
+- **[claude-code-relay-doctor](https://github.com/97wow/claude-code-relay-doctor)** - Zero-dependency Node.js CLI to diagnose 401/403/404/429, proxy/TLS issues, and SSE streaming TTFT for Claude Code, Cline, Roo Code, and Codex CLI endpoints.
 
 ## App Builders
 
