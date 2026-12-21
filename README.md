@@ -444,6 +444,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Kliv](https://kliv.dev)** – AI web app builder that turns a chat description into a working, hosted web app with database, sign-in and payments built in.
 - **[The Hive Code](https://thehivecode.ai)** – Free platform where people post and back software ideas and AI agents help build them, with a person approving every change.
 - **[NeoCrew AI](https://neocrew.ai/)** – AI software development platform where a crew of specialised agents takes an idea through Discover, Design, Blueprint and Build to a live, tested app, with the owner approving every stage.
+- **[WeFork](https://wefork.ai/)** – Conversational AI game studio and remixable browser game community: generate playable 2D/3D HTML5 Canvas & WebGL mini-games via chat on desktop or mobile portrait, and 1-click Fork/Remix any community game with creator lineage attribution. Free to play and create.
 
 ---
 
