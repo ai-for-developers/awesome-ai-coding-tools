@@ -1001,6 +1001,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[CybeDefend](https://github.com/CybeDefend/cybedefend)** – Open source Snyk alternative: one command in your coding agent runs SAST, SCA and secrets scanners, then the agent hunts business logic flaws and proves each with an exploit test.
 - **[Bravos](https://www.bugb.io/bravos)** – Commercial CLI and plugins for Claude Code, Codex, Copilot, Cursor, and Gemini CLI, built on GuardLink, that drive your own coding agent through the threat model and authorized pentests against targets you own to test which declared exposures are exploitable, keeping a retest for each fix. Runs locally. Free for one researcher in one repository; PR gating, SAST, and the code graph are on the paid Team plan.
 
+- **[MCPCheck](https://mcpcheck.mayleaf.dev)** – Client-side auditor, zero-dependency MIT CLI (`npx -y github:mayleaf/mcpcheck`), GitHub Action, and hosted MCP server that scans `mcp.json` for leaked secrets, unpinned commands, shell-injection risks, and context-token tool bloat. Free browser & OSS CLI tier ([GitHub](https://github.com/mayleaf/mcpcheck)).
 ---
 
 ## Database and API Tools
@@ -1110,6 +1111,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
 
+- **[TokenCut](https://tokencut.mayleaf.dev)** – LLM API cost & prompt-caching optimizer with a keyless remote Streamable HTTP MCP server (`https://tokencut.mayleaf.dev/api/mcp`) and zero-dependency MIT CLI (`npx -y github:mayleaf/tokencut`) for comparing Claude, GPT, Gemini, and DeepSeek token spend ([GitHub](https://github.com/mayleaf/tokencut)).
 ---
 
 ## Related Lists
