@@ -1112,6 +1112,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 
 ---
 
+- **[SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp)** – Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`): locally checks 16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, and SSR meta/JSON-LD/page structure with zero API key, plus optional SupaSEO cloud GEO tools.
+
 ## Related Lists
 
 - **[AI For Developers](https://aifordevelopers.org)** – Curated directory of AI dev tools.
