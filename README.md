@@ -281,6 +281,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Pilothouse](https://usepilothouse.com)** – Free, open-source (MIT) desktop app that runs Claude Code, Codex, Gemini CLI, Antigravity and opencode side by side in terminal tabs, with one inbox for their approvals, hand-off between agents when one hits its usage limit, and an iPhone app or browser to answer them away from the desk, end-to-end encrypted.
 
 ---
+- **[Apollo (ApolloX AI)](https://apollox.app/en)** – Local-first multi-model AI desktop coding workspace with Git worktree isolation, Plan/Build modes, Remote OAuth 2.1 MCP, and $0-markup 10-provider Cloud BYOK.
+
 
 ## CLI Tools
 
