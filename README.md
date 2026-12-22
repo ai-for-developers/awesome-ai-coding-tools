@@ -594,6 +594,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[a11ied](https://github.com/hypothesi/a11ied)** – Accessibility testing for developers and coding agents: WCAG and ARIA lookup, axe scans, VoiceOver, NVDA, and TalkBack automation, and agent-driven WCAG audits with reports. CLI, Vitest matchers, MCP server, and Agent Skills. Free, MIT.
 
 ---
+- **[VibeView](https://vibeview.io)** – Cloud iOS simulators, Android emulators and TVs that coding agents use through an MCP server and CLI to install a build, tap through the app and run plain-English tests.
 
 ## Code Search and Navigation
 
