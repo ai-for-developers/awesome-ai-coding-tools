@@ -882,6 +882,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Casama](https://casama.ai)** – AI teammates that run code on their own sandboxed Linux computers and can hand coding tasks to Claude Code, Codex or Cursor, with approval before risky actions, a CLI, a TypeScript client and a docs MCP server.
 - **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
 - **[gas](https://github.com/gilador/gas)** – Menu bar app and floating panel that show Claude Code, Codex and Grok plan usage limits and reset times. Free and open source.
+- **[QuotaView](https://quotaview.app/)** – Native Swift & Metal macOS Dynamic Island and floating pill monitor for 17 AI coding agents (Claude Code, Codex, Antigravity, Gemini CLI, DeepSeek Harness, etc.) with real-time quota rings, prompt cache hit rate tracking, in-notch approvals, desktop widgets, and free web calculators. Open-source edition on [GitHub](https://github.com/Duoasa/QuotaView).
 
 ---
 
