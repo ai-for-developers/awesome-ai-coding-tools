@@ -882,6 +882,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Casama](https://casama.ai)** – AI teammates that run code on their own sandboxed Linux computers and can hand coding tasks to Claude Code, Codex or Cursor, with approval before risky actions, a CLI, a TypeScript client and a docs MCP server.
 - **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
 - **[gas](https://github.com/gilador/gas)** – Menu bar app and floating panel that show Claude Code, Codex and Grok plan usage limits and reset times. Free and open source.
+- **[WhenReset & Team AI Budget Calculator (T Salon)](https://www.tsalon.tech/en/calculator/team-budget/)** – Free, zero-signup suite tracking quota reset schedules across 10 AI coding platforms (Claude 5h/7d, Codex Reset Cards, Antigravity Midnight PT, Copilot UTC, Cursor, Windsurf, DeepSeek), with a seat+token team budget calculator, RSS/webhook alerts, and a 21-guide [429 Error Wiki](https://www.tsalon.tech/en/errors/).
 
 ---
 
@@ -1109,6 +1110,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Klar](https://github.com/klar-run/klar)** – Local stdio MCP server (`klar-mcp`) and Claude Code plugin that add React chart components in plain SVG to a project: 110 charts and 12 example dashboards, light and dark, MIT.
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
+- **[T Salon WhenReset MCP](https://www.tsalon.tech/en/mcp/)** – Keyless remote Streamable HTTP MCP server (`https://www.tsalon.tech/api/reset/mcp/`) for Claude Code, Codex, and Cursor to query live AI coding quota resets, bonus reset cards, and 5-hour rolling window recovery times.
 
 ---
 
