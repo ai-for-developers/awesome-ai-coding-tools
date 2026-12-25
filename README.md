@@ -281,6 +281,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Pilothouse](https://usepilothouse.com)** – Free, open-source (MIT) desktop app that runs Claude Code, Codex, Gemini CLI, Antigravity and opencode side by side in terminal tabs, with one inbox for their approvals, hand-off between agents when one hits its usage limit, and an iPhone app or browser to answer them away from the desk, end-to-end encrypted.
 
 ---
+- **[Sculta Studio & Cloud MCP](https://sculta.org/guides/sculta-mcp-setup/)** – Browser pure-Rust WebAssembly 3D CAD workbench and Streamable HTTP MCP server (`https://sculta.org/mcp`) enabling AI coding agents to generate watertight STL/STEP/3MF/GLB 3D parts with free local editing.
 
 ## CLI Tools
 
