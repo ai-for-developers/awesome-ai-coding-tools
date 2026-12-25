@@ -960,6 +960,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Farna Control](https://github.com/farnalabs/farna-control)** – Self-hosted, air-gap capable Delivery Governance Platform: pipelines of agent, manual and human approval nodes with optional eval gates, run snapshots, and hash-chained audit events for governance decisions. Source-available (BUSL 1.1), free Community edition, alpha.
 - **[Vidai Control Room](https://vidaicontrol.com/platform/)** – AI gateway run inside your own network that puts Codex and other coding agents on any model under the same budgets, data masking and model rules; free Community edition.
 
+- **[9RouterX](https://github.com/yanstd888/9routerx)** – MIT-licensed single-binary Go self-hosted LLM gateway and token saver with an embedded dashboard, routing coding agents across 416 provider entries (including 248 free models) behind OpenAI- and Anthropic-compatible endpoints.
+
 ---
 
 ## Security
