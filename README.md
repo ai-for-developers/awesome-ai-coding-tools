@@ -1110,6 +1110,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
 
+- **[Chroma Audio MCP](https://github.com/haidood/chroma-audio-mcp)** – MIT-licensed Model Context Protocol server and zero-auth remote Streamable HTTP endpoint (`https://chroma-cdn.chromaaudio.workers.dev/mcp`) giving Claude Code, Cursor, Windsurf, and MCP clients access to audio DSP plugin catalogs, SHA-256 verification proofs, mixing guides, and browser auditioning tools.
+
 ---
 
 ## Related Lists
