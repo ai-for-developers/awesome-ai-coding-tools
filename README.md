@@ -1,5 +1,4 @@
 # Awesome AI Coding Tools
-**[NeuLume OCR](https://ocr.neulume.ai/en/)** – Local stdio MCP server (`uvx neulume-ocr-mcp`, 11 tools) and 7 Agent Skills for video hard-subtitle OCR (SRT/
 [![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
 A curated list of AI-powered coding tools: editors, agents, code completion, review assistants, testing, and more. For developers, teams, and tech enthusiasts looking to leverage AI in software engineering.
@@ -1110,6 +1109,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Klar](https://github.com/klar-run/klar)** – Local stdio MCP server (`klar-mcp`) and Claude Code plugin that add React chart components in plain SVG to a project: 110 charts and 12 example dashboards, light and dark, MIT.
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
+- **[NeuLume OCR](https://ocr.neulume.ai/en/)** – Local stdio MCP server (`uvx neulume-ocr-mcp`, 11 tools) and 7 Agent Skills for video hard-subtitle OCR (SRT/WebVTT export, timestamp search) and batch image/screenshot OCR (up to 1,000 files, JSONL/XLSX export). [GitHub](https://github.com/neulume/neulume-ocr-mcp).
 
 ---
 
