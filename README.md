@@ -385,6 +385,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Orion Handoff](https://github.com/OrionArchitekton/orion-handoff)** – Local MIT CLI that saves bounded coding-agent task context in immutable revisions; the next session selects the task and reviews what is still uncertain before continuing, and handoff data never grants permission to act.
 - **[Glyph Rig](https://github.com/fru-dev3/glyph)** – Open-source zsh CLI that names every Claude Code, Codex and Antigravity session with a label, the project, the machine and the start time, and reports each agent's remaining quota.
 - **[tagteam](https://github.com/MHRabea/tagteam)** – Open-source CLI that hands a coding task between Claude Code, Codex, and Claude Code on other providers via a structured handoff (task, done, next action, constraints, tests). Handoffs record git state so the next agent is warned about drift, and path constraints are checked against the diff with a CI-friendly exit code. MCP server + Claude Code hooks. Apache-2.0.
+- **[aiapio-kit](https://github.com/simonsxxs/shaouai-multi-protocol-api-kit)** – Zero-dependency Python and Node.js CLI plus Agent Skill (`SKILL.md`) that generates path-safe configs for Claude Code (`/v1/messages`), Codex CLI (`/v1/responses`), and Cursor (`/v1/chat/completions`), probes all four gateway endpoints with HTTP status diagnostics, and estimates multimodal AI video costs. Works with any `--base-url` gateway. Free, MIT.
 
 ---
 
