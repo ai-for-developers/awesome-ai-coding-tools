@@ -884,6 +884,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[gas](https://github.com/gilador/gas)** – Menu bar app and floating panel that show Claude Code, Codex and Grok plan usage limits and reset times. Free and open source.
 
 ---
+- [GitHub Copilot to PDF](https://neocortexai.in/github-copilot-to-pdf) - Privacy-first Chrome extension to export GitHub Copilot chat threads and syntax-highlighted code blocks to clean PDF or Markdown locally.
 
 ## AI Frameworks and SDKs
 
