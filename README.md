@@ -1,4 +1,5 @@
 # Awesome AI Coding Tools
+**[NeuLume OCR](https://ocr.neulume.ai/en/)** – Local stdio MCP server (`uvx neulume-ocr-mcp`, 11 tools) and 7 Agent Skills for video hard-subtitle OCR (SRT/
 [![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
 A curated list of AI-powered coding tools: editors, agents, code completion, review assistants, testing, and more. For developers, teams, and tech enthusiasts looking to leverage AI in software engineering.
