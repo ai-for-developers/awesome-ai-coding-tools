@@ -467,6 +467,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Orbital Supply](https://orbital.supply/?utm_source=awesome-ai-coding)** – Website prompts and code to paste into AI coding tools. Free tier available.
 - **[Brilliant](https://brilliant.design/)** – Free vector design tool with an MCP server, so Claude Code, Cursor, and Codex create and edit real, editable designs on a canvas you share with them.
 - **[Kite](https://kite.new/)** – Design tool your AI agents and your team share; agents connect via a hosted MCP server and draw editable layers. Free plan.
+- **[CloneSite](https://clonesite.dev/)** – MCP server and CLI that measures a public web page so Claude Code, Codex, or Cursor can rebuild it as code with your own name, words, and pictures. 2 pages free.
 
 ---
 ## Code Review and Refactoring
