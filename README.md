@@ -279,6 +279,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Ladder](https://itsladder.dev)** – Free, open-source macOS workspace that runs Claude Code, Codex and ACP agents across many repos, with approvals, git worktrees and executable plans.
 - **[Open Max](https://github.com/Max17190/open-max)** – A high-performance, self-extensible terminal coding agent harness in Rust, optimized for prompt caching. The agent can write new tools and skills as files and call them on its next step. Works with any OpenAI-compatible, Anthropic, or local model. MIT.
 - **[Pilothouse](https://usepilothouse.com)** – Free, open-source (MIT) desktop app that runs Claude Code, Codex, Gemini CLI, Antigravity and opencode side by side in terminal tabs, with one inbox for their approvals, hand-off between agents when one hits its usage limit, and an iPhone app or browser to answer them away from the desk, end-to-end encrypted.
+- **[Capy](https://capy.ai)** – Runs coding agents in parallel that open GitHub pull requests, with each thread in a cloud Linux VM, on your own computer, or on servers your organization controls. Free plan for your own computers.
 
 ---
 
@@ -537,6 +538,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[verifair](https://github.com/romanzdk/verifair)** – Self-hosted place where coding agents publish change reports (intent, evidence, verification) and people comment, sign and approve them. Open source (MIT).
 - **[RevHive](https://github.com/jovian-zhibai/RevHive)** – CLI and GitHub App that runs nine specialised reviewers over one diff (security, performance, logic, tests, style, refactor, docs, repo context, fix suggestions), then merges duplicates and arbitrates conflicting verdicts. Bring your own model endpoint — a self-hosted gateway or Ollama keeps the diff inside your network. Source-available under BSL 1.1; `pip install revhive-ai`.
 - **[Pyor](https://pyor.review)** – GitHub pull request review that groups the diff by importance and adds AI hints when you ask, with your own AI key or coding agent; free for your own repositories.
+- **[Capy Review](https://capy.ai/review)** – AI code review for GitHub pull requests that reads each diff in a full repository checkout and posts inline findings with a severity and a failure scenario. Free plan includes 100 review credits a month.
 
 ---
 
