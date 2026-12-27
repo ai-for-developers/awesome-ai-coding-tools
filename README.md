@@ -912,6 +912,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Code By AI](https://www.codebyai.net)** – One API key for Claude, Codex and Gemini coding agents; pay per token from 1/6 of official price across 21 models, no subscription.
 - **[Standard Compute](https://standardcompute.com)** – Cost-optimized, OpenAI- and Anthropic-compatible LLM API for coding agents that sends each step to the cheapest capable model, with automatic fallback, opt-in Europe/US processing rules, and no prompt storage or training.
 - **[Kaeso](https://kaeso.app)** – MIT-licensed, self-hosted AI gateway in Rust. Apps call one OpenAI- and Anthropic-compatible API; Kaeso checks the key, the model and the limits, then sends the request to the user's own model-provider accounts.
+- **[Wireseal](https://github.com/arshiaxbt/wireseal)** – Open-source (AGPL-3.0 gateway, Apache-2.0 SDKs & CLI) AI gateway pooling zero-card recurring free tiers behind OpenAI, Anthropic, and MCP endpoints with 0% BYOK markup, automatic 429 failover (`:never-stop`), fail-closed `:zdr`, secret redaction (`:redact`), and Ed25519 receipts.
 
 ---
 
