@@ -882,6 +882,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Casama](https://casama.ai)** – AI teammates that run code on their own sandboxed Linux computers and can hand coding tasks to Claude Code, Codex or Cursor, with approval before risky actions, a CLI, a TypeScript client and a docs MCP server.
 - **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
 - **[gas](https://github.com/gilador/gas)** – Menu bar app and floating panel that show Claude Code, Codex and Grok plan usage limits and reset times. Free and open source.
+- **[Uncrooked](https://uncrooked.app)** – Apple silicon Mac app and free MIT Claude Code plugin (github.com/uncrooked/record) for pointing at web bugs in Chrome, Safari, Edge, Brave, or Vivaldi while talking; transcribes voice locally and sends marked screenshots with source lines to Claude Code or Codex (paste for Cursor). The MIT plugin requires the paid Mac app beside it (10 recordings free, then US$15 a month or US$99 a year).
 
 ---
 
