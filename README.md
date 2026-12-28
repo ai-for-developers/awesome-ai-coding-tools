@@ -1001,6 +1001,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[CybeDefend](https://github.com/CybeDefend/cybedefend)** – Open source Snyk alternative: one command in your coding agent runs SAST, SCA and secrets scanners, then the agent hunts business logic flaws and proves each with an exploit test.
 - **[Bravos](https://www.bugb.io/bravos)** – Commercial CLI and plugins for Claude Code, Codex, Copilot, Cursor, and Gemini CLI, built on GuardLink, that drive your own coding agent through the threat model and authorized pentests against targets you own to test which declared exposures are exploitable, keeping a retest for each fix. Runs locally. Free for one researcher in one repository; PR gating, SAST, and the code graph are on the paid Team plan.
 
+- **[Stormbreaker](https://github.com/x64vbhv/stormbreaker)** – Open-source agent skill for authorized anti-obfuscation analysis, recovering real logic by execution, coverage and differential proof.
 ---
 
 ## Database and API Tools
