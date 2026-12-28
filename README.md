@@ -622,6 +622,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[README-AI](https://github.com/eli64s/readme-ai)** – AI tool for creating professional README files automatically.
 - **[DocuWriter.ai](https://www.docuwriter.ai/)** – AI documentation generator for codebases and APIs.
 - **[DiagramGPT (Eraser)](https://www.eraser.io/diagramgpt)** – Generate diagrams from code and text descriptions.
+- **[SVG Diagram](https://github.com/tonyzedginidze/svgdiagram)** – Open-source local CLI, stdio MCP server, Agent Skill, and free browser studio bundling 1,073 editable SVG diagram templates in 15 languages.
 - **[Theneo.io](https://theneo.io/)** – AI-powered API documentation generation.
 - **[Slab](https://slab.com/)** – Team knowledge base with AI search and automated documentation.
 - **[GPTutor](https://gptutor.tools/)** – VS Code extension for LLM-powered code explanations across 120+ languages.
