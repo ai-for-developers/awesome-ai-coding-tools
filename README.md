@@ -449,6 +449,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 
 ## UI Generators
 
+- **[Chilun UI](https://ui.chilunlab.com)** – Open-source library of 11,997+ live React/Tailwind UI assets with structured LLM reproduction prompts, drop-in CLI (`npx chilun-ui`), and an MCP server (`chilun-ui-mcp`) for Cursor and Claude Code.
 - **[v0.dev](https://v0.dev/)** – Vercel's AI tool for generating React UI from text and image prompts.
 - **[Stitch (Google)](https://stitch.withgoogle.com/)** – Google Labs tool using Gemini to generate multi-screen UI designs and front-end code from text or images.
 - **[Magic Patterns](https://www.magicpatterns.com/)** – AI platform for creating reusable UI components.
