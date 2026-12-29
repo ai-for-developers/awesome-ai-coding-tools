@@ -1014,6 +1014,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Dex](https://github.com/exmergo/dex)** – Open-source agent skills for analytics engineering: read-only warehouse profiling with PII flags and verified joins, dbt models and semantic layers as reviewable diffs, and schema-drift checks.
 - **[Gemmein](https://gemmein.com/r/dir)** – Backend for web and mobile apps with sign-in, protected data, payments, and AI tools.
 - **[HiAPI](https://hiapi.ai)** – Pay-as-you-go API key for image, video, audio and text models, with OpenAI-compatible text endpoints and async task APIs for media.
+- **[TheRouter](https://therouter.ai/)** – Unified LLM API gateway for Cursor, Claude Code, and OpenAI-compatible SDKs with automatic failover, $1,000/mo free BYOK routing governance, and an APAC Hong Kong edge gateway.
 
 ---
 
