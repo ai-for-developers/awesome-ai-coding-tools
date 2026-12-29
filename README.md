@@ -1112,6 +1112,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 
 ---
 
+- **[Shuka Planet MCP](https://shukaplanet.com/mcp)** – Free read-only remote MCP server (no API key) for checking AI subscription prices (ChatGPT Plus, Claude Pro, Gemini) with source and price-check date; compare before renewing a coding-tool subscription. Site: https://shukaplanet.com
+
 ## Related Lists
 
 - **[AI For Developers](https://aifordevelopers.org)** – Curated directory of AI dev tools.
