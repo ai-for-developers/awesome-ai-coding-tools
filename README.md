@@ -882,6 +882,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Casama](https://casama.ai)** – AI teammates that run code on their own sandboxed Linux computers and can hand coding tasks to Claude Code, Codex or Cursor, with approval before risky actions, a CLI, a TypeScript client and a docs MCP server.
 - **[Rota](https://wiltodelta.com/projects/rota/)** – Open-source native macOS menu bar app that schedules routines across Claude Code, Codex, Grok Build, Antigravity, and shell commands, collects the resulting sessions in one inbox, and exposes a local `rota mcp` server.
 - **[gas](https://github.com/gilador/gas)** – Menu bar app and floating panel that show Claude Code, Codex and Grok plan usage limits and reset times. Free and open source.
+- **[Obsidian AgentMesh](https://github.com/AlanWPY/obsidian-agent-mesh)** – Open-source (MIT), local-first multi-agent mission control cockpit for Obsidian that auto-discovers and orchestrates Claude Code, Codex CLI, Gemini CLI, Aider, and OpenCode with live session inspection and a 26-week token heatmap calendar.
 
 ---
 
