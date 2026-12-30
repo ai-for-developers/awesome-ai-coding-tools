@@ -1109,6 +1109,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Klar](https://github.com/klar-run/klar)** – Local stdio MCP server (`klar-mcp`) and Claude Code plugin that add React chart components in plain SVG to a project: 110 charts and 12 example dashboards, light and dark, MIT.
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
+- **[Reify Engine MCP](https://github.com/reify-engine/reify)** – Zero-dependency Python stdio MCP server and 29-command CLI for Reify v0.3.0, a deterministic C++23 3D game engine built for AI coding agents with direct GPU occlusion probes (`why-invisible`, `inspect`), `0-bit` cross-ISA replay `diff`, and a `149 KB` (`47 KB` gzipped) browser WASM playground.
 
 ---
 
