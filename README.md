@@ -1110,6 +1110,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
 
+- **[KRouter Memory](https://github.com/krouter-memory/KRouter)** – MIT-licensed, zero-LLM-ingest local stdio MCP server and CLI backed by plain Markdown and SQLite FTS5 that cites source pages, retires superseded decisions, and ships the 100%-offline `KRouter-Gate-2B` refusal gate (`95.5%–96.0%` / `1.7%` wrong on `heldout3`, 0 API keys) for Claude Code, Cursor, Codex, and Gemini CLI.
 ---
 
 ## Related Lists
