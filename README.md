@@ -915,6 +915,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 
 ---
 
+- [ChronoVM](https://chronovm.com) - Bare-metal Linux 6.12 KVM microVM & Tier-0 Wasm sandbox SDK and remote MCP server (`https://chronovm.com/mcp`) for parallel AI coding swarms (~2 ms RAM+disk forks, 50 ms 3-way Merkle merge, live zero-reboot scaling, `$0/hr` HITL freeze).
 ## Local LLM Tools
 
 - **[Ollama](https://ollama.com/)** – Run open-source LLMs locally with a simple CLI. Supports Llama, Mistral, CodeLlama, and dozens more.
