@@ -1111,6 +1111,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
 
 ---
+- **[AgentPulse Office MCP](https://github.com/lang-d/agentpulse-office-mcp)** – Zero-dependency local MCP server converting Markdown, CSV/JSONL, LaTeX, OpenAPI, SQL/Prisma, and TypeScript/Zod into native editable PowerPoint (.pptx), Excel (.xlsx), and Word (.docx) files.
 
 ## Related Lists
 
