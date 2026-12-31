@@ -385,6 +385,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Orion Handoff](https://github.com/OrionArchitekton/orion-handoff)** – Local MIT CLI that saves bounded coding-agent task context in immutable revisions; the next session selects the task and reviews what is still uncertain before continuing, and handoff data never grants permission to act.
 - **[Glyph Rig](https://github.com/fru-dev3/glyph)** – Open-source zsh CLI that names every Claude Code, Codex and Antigravity session with a label, the project, the machine and the start time, and reports each agent's remaining quota.
 - **[tagteam](https://github.com/MHRabea/tagteam)** – Open-source CLI that hands a coding task between Claude Code, Codex, and Claude Code on other providers via a structured handoff (task, done, next action, constraints, tests). Handoffs record git state so the next agent is warned about drift, and path constraints are checked against the diff with a CI-friendly exit code. MCP server + Claude Code hooks. Apache-2.0.
+- **[chinese-llm-coding-kit](https://github.com/liubinwork-ux/chinese-llm-coding-kit)** – Zero-dependency MIT CLI and Agent Skill for wiring 16 Chinese LLMs (DeepSeek V4 Pro/Flash, Qwen4 Max, Kimi K3.1 Pro, GLM-5.4, MiniMax M4) into Claude Code, Codex CLI (`wire_api = "responses"`), Oh My Pi, OpenCode, Cursor, and Cline, with terminal prompt-cache cost estimation and live streaming TTFT benchmarks. Free, MIT.
 
 ---
 
