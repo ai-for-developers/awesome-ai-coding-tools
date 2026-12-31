@@ -279,6 +279,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Ladder](https://itsladder.dev)** – Free, open-source macOS workspace that runs Claude Code, Codex and ACP agents across many repos, with approvals, git worktrees and executable plans.
 - **[Open Max](https://github.com/Max17190/open-max)** – A high-performance, self-extensible terminal coding agent harness in Rust, optimized for prompt caching. The agent can write new tools and skills as files and call them on its next step. Works with any OpenAI-compatible, Anthropic, or local model. MIT.
 - **[Pilothouse](https://usepilothouse.com)** – Free, open-source (MIT) desktop app that runs Claude Code, Codex, Gemini CLI, Antigravity and opencode side by side in terminal tabs, with one inbox for their approvals, hand-off between agents when one hits its usage limit, and an iPhone app or browser to answer them away from the desk, end-to-end encrypted.
+- **[Nori](https://noriagentic.com)** – Cloud platform for running Claude Code, Codex, Gemini CLI, OpenCode, or any ACP coding agent in isolated sandboxes from Slack, Discord, web, or CLI with scheduled and webhook automations.
+- **[Jiro](https://jiro.bot)** – Cloud AI software engineer built on Nori as a cross-harness set of skills and settings running on top of Claude Code, Codex, Gemini CLI, and other harnesses for proactive engineering workflows, structured planning, TDD, and PR review from Slack or the browser.
 
 ---
 
@@ -385,6 +387,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Orion Handoff](https://github.com/OrionArchitekton/orion-handoff)** – Local MIT CLI that saves bounded coding-agent task context in immutable revisions; the next session selects the task and reviews what is still uncertain before continuing, and handoff data never grants permission to act.
 - **[Glyph Rig](https://github.com/fru-dev3/glyph)** – Open-source zsh CLI that names every Claude Code, Codex and Antigravity session with a label, the project, the machine and the start time, and reports each agent's remaining quota.
 - **[tagteam](https://github.com/MHRabea/tagteam)** – Open-source CLI that hands a coding task between Claude Code, Codex, and Claude Code on other providers via a structured handoff (task, done, next action, constraints, tests). Handoffs record git state so the next agent is warned about drift, and path constraints are checked against the diff with a CI-friendly exit code. MCP server + Claude Code hooks. Apache-2.0.
+- **[Nori CLI](https://github.com/tilework-tech/nori-cli)** – Open-source (Apache-2.0) Rust terminal client for switching between Claude Code, Codex, Gemini CLI, and any ACP-compatible coding agent from one TUI.
 
 ---
 
