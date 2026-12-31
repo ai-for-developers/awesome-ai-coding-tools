@@ -386,6 +386,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Glyph Rig](https://github.com/fru-dev3/glyph)** – Open-source zsh CLI that names every Claude Code, Codex and Antigravity session with a label, the project, the machine and the start time, and reports each agent's remaining quota.
 - **[tagteam](https://github.com/MHRabea/tagteam)** – Open-source CLI that hands a coding task between Claude Code, Codex, and Claude Code on other providers via a structured handoff (task, done, next action, constraints, tests). Handoffs record git state so the next agent is warned about drift, and path constraints are checked against the diff with a CI-friendly exit code. MCP server + Claude Code hooks. Apache-2.0.
 
+- **[lexa](https://lexacli.asia/)** – Terminal coding agent on DeepSeek Ultra Fast · Uncensored: 1,048,000-token context, autonomous `/goal` runs, built-in browser with captcha handling and Tor (`.onion`), 1.5M free tokens per day. Windows and Linux, licence key per device. Proprietary.
+
 ---
 
 ## App Builders
