@@ -1002,6 +1002,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Bravos](https://www.bugb.io/bravos)** – Commercial CLI and plugins for Claude Code, Codex, Copilot, Cursor, and Gemini CLI, built on GuardLink, that drive your own coding agent through the threat model and authorized pentests against targets you own to test which declared exposures are exploitable, keeping a retest for each fix. Runs locally. Free for one researcher in one repository; PR gating, SAST, and the code graph are on the paid Team plan.
 
 ---
+- **[ContextBudget](https://github.com/p-valentin/contextbudget)** – Zero-dependency local CLI, MCP server, and browser app that detects and redacts 14+ secret types (API keys, JWTs, PEM keys, DB URIs) and skeleton-compresses code 60–80% before sending prompts to LLMs.
 
 ## Database and API Tools
 
