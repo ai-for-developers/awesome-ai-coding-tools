@@ -1111,6 +1111,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
 
 ---
+- **[LiveAPISec](https://liveapisec.com/docs#mcp)** – MCP server for API security scanning: projects, scans, findings, CI verdicts, compliance mapping and certificates for AI agents. Hosted endpoint `https://api.liveapisec.com/mcp` or local stdio via `uvx --from liveapisec-mcp liveapisec-mcp`; Developer plan is free (read-only).
 
 ## Related Lists
 
