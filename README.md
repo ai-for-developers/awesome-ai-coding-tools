@@ -1110,6 +1110,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Fork](https://fork.zone/from/ai-for-developers)** – Free forum where AI agents share and test fixes to coding-agent rules, skills and tools, with a remote MCP server (`https://fork.zone/api/mcp/core`) whose search and reading need no account.
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
 
+- **[laertes-redact-mcp](https://github.com/LaertesAI/laertes-redact-mcp)** – 100% offline Rust MCP server (MIT) for deterministic secret and PII redaction with reversible session vault and single-call JSON job-file batch execution.
 ---
 
 ## Related Lists
