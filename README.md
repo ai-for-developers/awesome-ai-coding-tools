@@ -469,6 +469,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Kite](https://kite.new/)** – Design tool your AI agents and your team share; agents connect via a hosted MCP server and draw editable layers. Free plan.
 
 ---
+- **[Sculta Workbench](https://github.com/celandineakina-cpu/sculta-workbench)** – Native Windows desktop workbench for visual editing with AST-safe 0-token deterministic writes, 180-frame physics preflight before Agent scene commits, and BYOK multi-agent review; built on Sculta (MIT).
 ## Code Review and Refactoring
 
 - **[AICodeSlopMonitor](https://slopcodemonitor.ai/)** – Detects low-quality and AI-generated code patterns to help developers review and improve codebases.
