@@ -649,6 +649,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Phi-4 (Microsoft)](https://www.microsoft.com/en-us/research/blog/phi-4-technical-report/)** – Microsoft's lightweight, efficient model family with strong coding performance.
 - **[outsourcerer](https://github.com/alexgreensh/outsourcerer)** – Delegates coding grunt-work to other harnesses and models from the terminal while your main session stays the orchestrator.
 - **[aivs.tv](https://aivs.tv/best-ai-for-coding/)** – Compare coding models and harnesses on identical prompts: 370+ side-by-side outputs collected from X, with reported cost and time.
+- **[Telemach 1.5B & 7B (Laertes AI)](https://huggingface.co/LaertesAI)** – Open-source (Apache 2.0) compact local coding models fine-tuned on Qwen2.5-Coder for resource-efficient local code generation and hybrid agent workflows.
 
 ---
 
