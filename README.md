@@ -593,6 +593,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** – Free, open-source skill and CLI that makes coding agents state formal properties, run the checks, and record review evidence before reporting work done.
 - **[a11ied](https://github.com/hypothesi/a11ied)** – Accessibility testing for developers and coding agents: WCAG and ARIA lookup, axe scans, VoiceOver, NVDA, and TalkBack automation, and agent-driven WCAG audits with reports. CLI, Vitest matchers, MCP server, and Agent Skills. Free, MIT.
 
+- **[Tool-Calling & Abstention Bench](https://github.com/LaertesAI/tool-calling-abstention-bench)** – Open-source (Apache-2.0) bilingual (EN/DE) LLM benchmark and zero-dependency OpenAI-compatible eval runner testing unseen strict tool calling, capability-gap abstention, and prompt-injection resistance.
 ---
 
 ## Code Search and Navigation
