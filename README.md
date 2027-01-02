@@ -303,7 +303,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[AI Badger](https://github.com/PVRLabs/aibadger)** – Local-first CLI for extracting clean, relevant codebase context to paste into any AI coding assistant.
 - **[agentchecker](https://github.com/moisesvalero/agentchecker)** – CLI that scans `AGENTS.md`, `CLAUDE.md`, Cursor rules, and Copilot instructions for contradictions and auto-fixes them. `npx agentchecker`
 - **[cc-code](https://github.com/cc-claws/cc-code)** – Rust-native terminal agent, Claude Code `.claude/` config compatible. Multi-model (DeepSeek/MiMo/GLM), ~50MB memory.
-- **[dotdog](https://github.com/specdog/dotdog)** – CLI for structured software specs. Write .dog files, compile to .dag graphs, query via MCP server. Validates completeness, detects drift. 
+- **[dotdog](https://github.com/specdog/dotdog)** – CLI for structured software specs. Write .dog files, compile to .dag graphs, query via MCP server. Validates completeness, detects drift.
 - **[Vernclaw Connect CLI](https://vernclaw.com/)** – Official connector CLI with JSON-first agent-friendly connector invocation, managed connectors, and bundled skill docs for open-source workflows.
 - **[grokpack](https://github.com/Rennlabs/grokpack)** – Unofficial Grok Build companion suite for Claude Code: observe (orientation card), drive (Grok executes / Claude orchestrates + gate), display (tmux HUD). MIT.
 - **[agent-trace](https://github.com/liangzhengtao/agent-trace)** – Post-session analysis for AI coding agents. Track costs, tokens, tool health, and every conversation. Supports Kimi Code, Claude Code, Codex, OpenCode.
@@ -923,7 +923,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[GPT4All](https://gpt4all.io/)** – Free, local, privacy-aware chatbot running LLMs on consumer hardware.
 - **[llamafile](https://github.com/Mozilla-Ocho/llamafile)** – Mozilla project that packages LLMs into single executable files that run anywhere.
 - **[LocalAI](https://localai.io/)** – Open-source OpenAI-compatible API for running models locally without GPU.
-- **[Diffron](https://github.com/Tetramatrix/diffron)** – Git commit message and PR description generator using AMD Lemonade via lemonade-python-sdk. 
+- **[Diffron](https://github.com/Tetramatrix/diffron)** – Git commit message and PR description generator using AMD Lemonade via lemonade-python-sdk.
 - **[Atomic Agent](https://atomicagent.io/docs)** – Terminal coding agent that runs open-weight models entirely on your machine through a llama.cpp fork, with agentic tool use and local memory built in.
 - **[Unified AI System](https://github.com/happy520ai/unified-ai-system)** – Apache-2.0 self-hosted gateway in front of local and hosted models: OpenAI/Anthropic-compatible APIs, virtual keys with token budgets, exact + lexical-approximate cache, audit trail, and an stdio MCP server with reverse governance — ships a deterministic local fake provider, so the whole surface is testable with no GPU and no API key.
 - **[Rapid-MLX](https://rapidmlx.com/)** – Run language models on Apple Silicon with OpenAI- and Anthropic-compatible local APIs and tool calling for coding agents.
@@ -948,7 +948,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Infracost](https://www.infracost.io/)** – Cloud cost estimation in pull requests for Terraform/Pulumi.
 - **[Jenkins X](https://jenkins-x.io/)** – Cloud-native CI/CD with AI-enhanced automation.
 - **[DeployRamp](https://www.deployramp.com)** – AI-powered feature flagging platform that can automatically wrap PRs in feature flags.
-- **[Middleware](https://middleware.io/)** – Full stack observability platform with AI SRE Agent. 
+- **[Middleware](https://middleware.io/)** – Full stack observability platform with AI SRE Agent.
 - **[Kuberns](https://kuberns.com/)** – Agentic AI deployment platform that auto-detects tech stacks, provisions infrastructure, and deploys applications from GitHub repositories with zero configuration.
 - **[DownForAI](https://downforai.com/)** – Real-time status monitoring for 800+ AI services including ChatGPT, Claude, Gemini, Midjourney, and Groq. Tracks uptime, latency, and community outage reports.
 - **[KubeStellar Console](https://github.com/kubestellar/console)** – Open-source multi-cluster Kubernetes dashboard with an MCP server (kc-agent) enabling AI coding agents to query and manage clusters via natural language.
@@ -1014,6 +1014,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Dex](https://github.com/exmergo/dex)** – Open-source agent skills for analytics engineering: read-only warehouse profiling with PII flags and verified joins, dbt models and semantic layers as reviewable diffs, and schema-drift checks.
 - **[Gemmein](https://gemmein.com/r/dir)** – Backend for web and mobile apps with sign-in, protected data, payments, and AI tools.
 - **[HiAPI](https://hiapi.ai)** – Pay-as-you-go API key for image, video, audio and text models, with OpenAI-compatible text endpoints and async task APIs for media.
+- **[ai-api-probe](https://github.com/Prinput/ai-api-probe)** – Zero-dependency Python CLI to benchmark OpenAI, Anthropic Messages, and native Gemini (/v1beta) API gateways locally for TTFT, streaming TPS, and tool_use compatibility (MIT).
 
 ---
 
